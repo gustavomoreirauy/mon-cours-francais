@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Venir de en français : la conjugaison de venir, de + le = du, de + les = des, les pays et les villes, venir de ≠ aller à, et la possession avec de. 10 exercices interactifs et phonétique « ien ». A1-A2.">
+  <title>Venir de · Grammaire A1-A2 | Français</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared.css">
+  <style>
+    :root { --page-accent: var(--gold); }
+
+    body {
+      background-image:
+        radial-gradient(circle at 15% 8%,  rgba(202,138,4,.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 65%, rgba(5,150,105,.05) 0%, transparent 45%),
+        radial-gradient(circle at 50% 100%,rgba(234,88,12,.04) 0%, transparent 45%);
+    }
+
+    /* ── Layout ──────────────────────────────── */
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ── Hero ────────────────────────────────── */
+    header.hero {
+      padding: 4.5rem 2rem 3rem;
+      max-width: 860px;
+      margin: 0 auto;
+      border-bottom: 1px solid var(--rule);
+    }
+    .breadcrumb {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .breadcrumb span { color: var(--page-accent); font-weight: 700; }
+    .lesson-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      background: var(--page-accent);
+      color: #fff;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    h1.title {
+      font-family: var(--serif-display);
+      font-weight: 800;
+      font-size: clamp(2.6rem, 7.5vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 1.1rem;
+      font-variation-settings: "opsz" 144;
+    }
+    h1.title em { font-style: normal; color: var(--page-accent); }
+
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1rem; }
+    .pill {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: 2px;
+      border: 1.5px solid;
+    }
+    .pill-level { border-color: var(--gold); color: var(--gold); }
+    .pill-ne    { border-color: var(--primary); color: var(--primary); }
+    .pill-eli   { border-color: var(--secondary); color: var(--secondary); }
+    .pill-de    { border-color: var(--tertiary); color: var(--tertiary); }
+
+    /* ── Sticky Nav ──────────────────────────── */
+    nav.sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250,246,236,.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.8rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .nav-back {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--ink-faint);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--page-accent); }
+    .nav-brand {
+      font-family: var(--serif-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+      font-variation-settings: "opsz" 36;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      list-style: none;
+      flex: 1;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links li a {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--ink-faint);
+      text-decoration: none;
+      padding: 0.3rem 0.7rem;
+      border-radius: 2px;
+      white-space: nowrap;
+      transition: all .15s;
+    }
+    .nav-links li a:hover,
+    .nav-links li a.active { color: var(--page-accent); background: rgba(202,138,4,.1); }
+
+    /* ── Intro ES ────────────────────────────── */
+    .intro-es-wrap { max-width: 860px; margin: 0 auto; padding: 2rem 2rem 0; }
+    .intro-es {
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--ink-faint);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+    }
+    .intro-es-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 0.4rem;
+    }
+    .intro-es-body {
+      font-family: var(--serif-body);
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin: 0;
+    }
+    .intro-es-body strong { color: var(--ink); font-weight: 600; }
+    .intro-es-body em { color: var(--page-accent); font-style: italic; }
+
+    /* ── Section headings ────────────────────── */
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--page-accent);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+    .section-kicker::before { content: ""; width: 28px; height: 2px; background: var(--page-accent); }
+    h2.section-title {
+      font-family: var(--serif-display);
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 700;
+      font-variation-settings: "opsz" 36;
+      color: var(--ink);
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.02em;
+    }
+    .section-sub {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      color: var(--ink-faint);
+      margin-bottom: 1.25rem;
+    }
+    .lesson-section { padding: 3rem 0 1rem; border-top: 1px solid var(--rule-soft); }
+    .lesson-section:first-child { border-top: none; }
+
+    /* ── Formula strip ───────────────────────── */
+    .formula {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 1.15rem 1rem;
+      margin: 0.5rem 0 1.25rem;
+    }
+    .f-tok {
+      font-family: var(--serif-display);
+      font-variation-settings: "opsz" 36;
+      font-size: clamp(1.15rem, 3.6vw, 1.65rem);
+      font-weight: 700;
+      padding: 0.28rem 0.85rem;
+      border-radius: 4px;
+      letter-spacing: -0.01em;
+    }
+    .f-neg  { background: rgba(202,138,4,.14); color: var(--gold); border: 1.5px solid rgba(202,138,4,.45); }
+    .f-verb { background: var(--bg-deep); color: var(--ink); border: 1.5px solid var(--rule); }
+    .f-plus { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+
+    /* ── Article table ───────────────────────── */
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .art-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0 1.25rem;
+      font-family: var(--serif-body);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .art-table th, .art-table td {
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+      border: 1px solid var(--rule-soft);
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+    .art-table td.wrap-cell { white-space: normal; }
+    .art-table thead th, .art-table tbody th {
+      font-family: var(--mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      background: var(--bg-deep);
+    }
+    .art-table td b { color: var(--page-accent); }
+    .art-table td.spk { cursor: pointer; transition: background .15s; }
+    .art-table td.spk:hover { background: rgba(202,138,4,.08); }
+    .art-table td.aff { color: var(--ink-faint); }
+
+    /* ── Rule box ────────────────────────────── */
+    .rule-box {
+      background: rgba(202,138,4,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+    .rule-box b { color: var(--ink); }
+    .rule-box em { color: var(--page-accent); font-style: italic; font-weight: 600; }
+    .rule-box .rb-ex { display: block; margin-top: 0.3rem; }
+    .rule-box del { color: var(--ink-faint); }
+
+    .attn-box {
+      background: rgba(234,88,12,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--secondary);
+      border-radius: 3px;
+      padding: 0.85rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .attn-box .attn-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: 0.35rem;
+    }
+    .attn-box b { color: var(--ink); }
+    .attn-box em { color: var(--secondary); font-style: italic; font-weight: 600; }
+    .attn-box .rb-ex { display: block; margin-top: 0.3rem; }
+
+    /* ── Speech card (Nina) ──────────────────── */
+    .speech {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 0.95rem 1.15rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .speech-head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.55rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    .speech-name {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      flex: 1;
+    }
+    .speech-body {
+      font-family: var(--serif-body);
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+    .speech-body b { color: var(--page-accent); }
+
+    /* ── Transform pairs ─────────────────────── */
+    .tr-pair {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.55rem 0.7rem;
+      margin: 0.4rem 0;
+      flex-wrap: wrap;
+    }
+    .tr-a { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); }
+    .tr-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); }
+    .tr-b { font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); flex: 1; min-width: 12rem; }
+    .tr-b b { color: var(--page-accent); }
+    .tr-b u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Example phrases (with audio) ────────── */
+    .ex-phrase {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.7rem;
+      margin: 0.4rem 0;
+    }
+    .ex-phrase .exp-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .ex-phrase .exp-text b { color: var(--page-accent); }
+    .mini-audio {
+      flex-shrink: 0;
+      width: 1.7rem;
+      height: 1.7rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      background: var(--bg-deep);
+      color: var(--page-accent);
+      font-size: 0.66rem;
+      cursor: pointer;
+      transition: all .12s;
+    }
+    .mini-audio:hover { background: var(--page-accent); color: #fff; border-color: var(--page-accent); }
+
+    /* ── Vocabulary grid ─────────────────────── */
+    .voc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.5rem;
+    }
+    .voc-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.65rem;
+    }
+    .voc-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .voc-text .art-m { color: var(--primary); font-weight: 600; }
+    .voc-text .art-f { color: var(--accent); font-weight: 600; }
+    .voc-text .art-p { color: var(--tertiary); font-weight: 600; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--mono); font-size: 0.62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.8rem; }
+    .legend b { font-weight: 700; }
+    .legend .l-m b { color: var(--primary); }
+    .legend .l-f b { color: var(--accent); }
+    .legend .l-p b { color: var(--tertiary); }
+
+    /* ── Exercises ───────────────────────────── */
+    .ex-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 5px; margin: 1.25rem 0; overflow: hidden; }
+    .ex-head { display: flex; align-items: center; gap: 0.9rem; padding: 0.85rem 1.1rem; background: var(--bg-deep); border-bottom: 1px solid var(--rule); }
+    .ex-num { font-family: var(--serif-display); font-size: 1.8rem; font-weight: 800; line-height: 1; color: var(--page-accent); font-variation-settings: "opsz" 9; min-width: 2rem; }
+    .ex-meta { display: flex; flex-direction: column; gap: 0.1rem; }
+    .ex-stars { font-size: 0.72rem; color: var(--gold); letter-spacing: .05em; }
+    .ex-title { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+    .ex-instr { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); font-style: italic; margin-left: auto; }
+    @media (max-width: 560px) { .ex-instr { display: none; } }
+    .ex-body { padding: 1.1rem 1.25rem; }
+    .ex-foot { display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1.25rem; border-top: 1px solid var(--rule-soft); background: var(--bg); }
+    .ex-example {
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      color: var(--ink-faint);
+      background: var(--bg);
+      border: 1px dashed var(--rule);
+      border-radius: 3px;
+      padding: 0.45rem 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+    .ex-example b { color: var(--page-accent); font-weight: 600; }
+
+    .btn-check { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.95rem; border: none; border-radius: 3px; background: var(--page-accent); color: #fff; cursor: pointer; transition: all .2s; }
+    .btn-check:hover { filter: brightness(.88); }
+    .btn-reset { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.8rem; border: 1.5px solid var(--rule); border-radius: 3px; background: transparent; color: var(--ink-faint); cursor: pointer; transition: all .2s; }
+    .btn-reset:hover { border-color: var(--ink-soft); color: var(--ink-soft); }
+    .score-chip { font-family: var(--mono); font-size: 0.74rem; font-weight: 700; padding: 0.18rem 0.55rem; border-radius: 2px; background: var(--bg-deep); color: var(--ink-faint); margin-left: auto; min-width: 2.5rem; text-align: center; transition: all .3s; }
+    .score-chip.good { background: rgba(5,150,105,.14); color: var(--tertiary); }
+    .score-chip.bad  { background: rgba(234,88,12,.13);  color: var(--secondary); }
+
+    /* ── Ayuda en español (glosas a demanda) ── */
+    .es-btn {
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      line-height: 1;
+      padding: 0.24rem 0.42rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 2px;
+      background: var(--paper);
+      color: var(--ink-faint);
+      cursor: pointer;
+      transition: all .15s;
+      flex-shrink: 0;
+    }
+    .es-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .es-btn.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .es-row { display: flex; justify-content: flex-end; margin: -0.55rem 0 0.55rem; }
+    .ex-head .es-btn { margin-left: 0.6rem; }
+    .nav-es { margin-left: auto; }
+
+    .es-gloss {
+      display: none;
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--primary);
+      border-radius: 3px;
+      padding: 0.7rem 0.95rem;
+      margin: 0 0 1rem;
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+    .es-gloss.show { display: block; animation: fadeUp .18s ease-out; }
+    .es-gloss b  { color: var(--ink); font-weight: 600; }
+    .es-gloss em { color: var(--primary); font-weight: 600; }
+    .es-gloss .es-tag {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.3rem;
+    }
+    /* dentro de una tarjeta de ejercicio: a ras, sin margen exterior */
+    .es-gloss.in-card { margin: 0; border-radius: 0; border-top: none; border-right: none; }
+
+    /* Fill-in (short blanks) */
+    .fi-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.6; }
+    .fi-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .fi-input { border: none; border-bottom: 2px solid var(--rule); background: transparent; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); padding: 0.05rem 0.25rem; min-width: 4rem; outline: none; transition: border-color .2s; text-align: center; }
+    .fi-input:focus { border-bottom-color: var(--page-accent); }
+    .fi-input.ok    { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .fi-input.err   { border-bottom-color: var(--secondary); color: var(--secondary); }
+
+    /* Word order */
+    .wo-block { margin: 1.1rem 0; }
+    .wo-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); margin-bottom: 0.35rem; }
+    .wo-stage {
+      min-height: 2.4rem;
+      background: var(--bg);
+      border: 2px dashed var(--rule);
+      border-radius: 4px;
+      padding: 0.35rem 0.55rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      transition: border-color .2s, background .2s;
+    }
+    .wo-stage.has-items { border-style: solid; border-color: rgba(202,138,4,.4); }
+    .wo-stage.ok-s  { border-color: var(--tertiary); background: rgba(5,150,105,.05); }
+    .wo-stage.err-s { border-color: var(--secondary); background: rgba(234,88,12,.05); }
+    .wo-pool { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .wo-token {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      padding: 0.22rem 0.6rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 3px;
+      background: var(--paper);
+      cursor: pointer;
+      transition: all .15s;
+      color: var(--ink);
+      user-select: none;
+    }
+    .wo-pool .wo-token:hover { border-color: var(--page-accent); background: rgba(202,138,4,.08); }
+    .wo-pool .wo-token.used  { opacity: .28; pointer-events: none; }
+    .wo-stage .wo-token { border-color: var(--page-accent); background: rgba(202,138,4,.1); cursor: pointer; }
+    .wo-stage .wo-token:hover { border-color: var(--secondary); background: rgba(234,88,12,.08); }
+
+    /* Sentence writing */
+    .sent-item { margin: 0.85rem 0; padding-bottom: 0.8rem; border-bottom: 1px dashed var(--rule-soft); }
+    .sent-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .sent-q { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.55; }
+    .sent-q .fi-letter { margin-right: 0.35rem; }
+    .sent-q del { color: var(--ink-faint); text-decoration-color: var(--secondary); }
+    .sent-q .hearts { color: var(--accent); letter-spacing: 0.08em; }
+    .sent-q .hearts.no { color: var(--ink-faint); text-decoration: line-through; text-decoration-color: var(--secondary); }
+    .sent-row { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.4rem; padding-left: 1.45rem; }
+    .sent-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); flex-shrink: 0; }
+    .sent-fixed { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink-soft); flex-shrink: 0; }
+    .sent-inp {
+      flex: 1;
+      min-width: 6rem;
+      border: none;
+      border-bottom: 2px solid var(--rule);
+      background: transparent;
+      font-family: var(--serif-body);
+      font-size: 0.97rem;
+      color: var(--ink);
+      padding: 0.12rem 0.3rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .sent-inp:focus { border-bottom-color: var(--page-accent); }
+    .sent-inp.ok  { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .sent-inp.err { border-bottom-color: var(--secondary); color: var(--secondary); }
+    .sent-sol {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+      padding-left: 1.45rem;
+      font-family: var(--serif-body);
+      font-size: 0.89rem;
+      color: var(--tertiary);
+    }
+    .sent-sol.show { display: flex; }
+    .sent-sol .sol-label { font-family: var(--mono); font-size: 0.58rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); flex-shrink: 0; align-self: flex-start; padding-top: 0.22rem; }
+    .sent-sol .sol-text { flex: 1; }
+    .sent-sol .mini-audio { color: var(--tertiary); align-self: flex-start; }
+    .sent-sol .mini-audio:hover { background: var(--tertiary); border-color: var(--tertiary); color: #fff; }
+
+    .ex-tip { font-family: var(--serif-body); font-size: 0.85rem; color: var(--ink-faint); font-style: italic; margin-bottom: 0.9rem; }
+
+    /* ── Footer ──────────────────────────────── */
+    footer { margin-top: 5rem; border-top: 1px solid var(--rule); padding: 2.5rem 2rem; max-width: 860px; margin-left: auto; margin-right: auto; }
+    footer .colophon { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); line-height: 1.6; font-style: italic; }
+
+    @media (max-width: 640px) {
+      header.hero { padding: 3rem 1.25rem 2rem; }
+      .wrap { padding: 0 1.25rem; }
+      .nav-inner { padding: 0.8rem 1.25rem; }
+      .intro-es-wrap { padding: 2rem 1.25rem 0; }
+      .voc-grid { grid-template-columns: 1fr 1fr; }
+      .ex-body { padding: 1rem 0.9rem; }
+      .ex-foot { padding: 0.65rem 0.9rem; }
+      .sent-row, .sent-sol { padding-left: 0; }
+    }
+    @media (max-width: 560px) {
+      /* .ex-instr se oculta: el botón ES toma su lugar a la derecha */
+      .ex-head .es-btn { margin-left: auto; }
+    }
+
+    /* ══ Leçon 8 — estilos propios ═══════════════ */
+    .f-eq { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+    .f-res { background: rgba(5,150,105,.12); color: var(--tertiary); border: 1.5px solid rgba(5,150,105,.4); }
+    .formula.tight { margin: 0.4rem 0; padding: 0.7rem 1rem; }
+    .formula-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0.5rem 0 1.25rem; }
+    .formula-grid .formula { margin: 0; }
+    @media (max-width: 640px) { .formula-grid { grid-template-columns: 1fr; } }
+
+    .art-table td.spk em { color: var(--ink-faint); font-style: italic; }
+
+    /* Pays : 4 columnas (du / de / d' / des) */
+    .pays-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1rem; }
+    .pays-col { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+    .pays-head { font-family: var(--mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); background: var(--bg-deep); padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--rule); }
+    .pays-head b { color: var(--page-accent); font-size: 0.8rem; letter-spacing: 0.04em; text-transform: none; }
+    .pays-row { display: flex; align-items: center; gap: 0.5rem; padding: 0.38rem 0.75rem; border-bottom: 1px solid var(--rule-soft); font-family: var(--serif-body); font-size: 0.93rem; color: var(--ink); }
+    .pays-row:last-child { border-bottom: none; }
+    .pays-row span { flex: 1; }
+    .pays-row b { color: var(--page-accent); }
+
+    /* Opción múltiple (ej. 1, 5) */
+    .mc-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin: 0.7rem 0; font-family: var(--serif-body); font-size: 0.97rem; }
+    .mc-prefix { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .mc-text { color: var(--ink-soft); }
+    .mc-opts { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .mc-btn { font-family: var(--serif-body); font-size: 0.93rem; font-weight: 600; font-style: italic; padding: 0.25rem 0.7rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--bg-deep); color: var(--ink); cursor: pointer; transition: all .15s; }
+    .mc-btn:hover { border-color: var(--page-accent); background: var(--paper); }
+    .mc-btn.selected { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .mc-btn.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .mc-btn.err { border-color: var(--secondary); background: rgba(234,88,12,.1); color: var(--secondary); text-decoration: line-through; cursor: default; }
+    .mc-btn:disabled { cursor: default; }
+    .mc-btn:disabled:hover { background: inherit; }
+
+    /* Relier (ej. 3, 6) */
+    .match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: start; }
+    @media (max-width: 540px) { .match-wrap { grid-template-columns: 1fr; } }
+    .match-col { display: flex; flex-direction: column; gap: 0.45rem; }
+    .match-item { font-family: var(--serif-body); font-size: 0.95rem; padding: 0.5rem 0.85rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--paper); cursor: pointer; transition: all .15s; color: var(--ink); line-height: 1.4; user-select: none; }
+    .match-item:hover:not([data-locked]) { border-color: var(--page-accent); }
+    .match-item.sel { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .match-item.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .match-item.err { border-color: var(--secondary); background: rgba(234,88,12,.1); }
+
+    /* Pistas del laberinto (ej. 4) */
+    .clue { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--serif-body); color: var(--ink-faint); margin-left: 0.35rem; }
+    .clue .emo { font-size: 1.15rem; }
+
+    /* Rellenar con varios huecos (ej. 8) */
+    .fm-item { margin: 0.8rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 2; }
+    .fm-item .fi-input { min-width: 2.6rem; }
+    .fm-sol { display: none; font-size: 0.86rem; color: var(--tertiary); padding-left: 1.5rem; line-height: 1.5; }
+    .fm-sol.show { display: block; }
+
+    /* Phonétique (ej. 9, 10) */
+    .ph-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin: 0.55rem 0; }
+    .ph-word { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); font-style: italic; min-width: 5rem; }
+    .ph-word.show { color: var(--ink); font-style: normal; font-weight: 600; }
+    .ph-head { display: flex; gap: 0.6rem; margin: 0 0 0.4rem 4.4rem; font-family: var(--mono); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
+    .ph-head u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Volver a la portada (abajo) ────────── */
+    footer .back-link { margin-top: 1.1rem; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════ HERO ════════════════════════════════════════ -->
+  <header class="hero">
+    <div class="breadcrumb">
+      <span class="lesson-num-badge">8</span>
+      Grammaire A1–A2 · <span>Leçon 8</span>
+    </div>
+    <h1 class="title">Venir <em>de</em></h1>
+    <p class="lede">Avec <strong>venir de</strong>, on dit <strong>d'où on vient</strong> : je viens <em>de</em> Grèce, je viens <em>du</em> Japon, je viens <em>des</em> États-Unis. Le petit mot <strong>de</strong> sert aussi à exprimer la <strong>possession</strong> : le chien <em>de</em> Mina.</p>
+    <div class="hero-pills">
+      <span class="pill pill-level">A1</span>
+      <span class="pill pill-ne">Venir</span>
+      <span class="pill pill-eli">du / des</span>
+      <span class="pill pill-de">Origine</span>
+    </div>
+  </header>
+
+  <!-- ════ STICKY NAV ═══════════════════════════════════ -->
+  <nav class="sticky-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-back">← Accueil</a>
+      <span class="nav-brand">Venir de</span>
+      <ul class="nav-links">
+        <li><a href="#venir">Venir</a></li>
+        <li><a href="#contractions">De + article</a></li>
+        <li><a href="#pays">Pays &amp; villes</a></li>
+        <li><a href="#aller-venir">Aller / venir</a></li>
+        <li><a href="#possession">Possession</a></li>
+        <li><a href="#exercices">Exercices</a></li>
+      </ul>
+      <button type="button" class="es-btn nav-es" id="esToggle" title="Mostrar u ocultar todas las ayudas en español">ES</button>
+    </div>
+  </nav>
+
+  <!-- ════ MAIN ═════════════════════════════════════════ -->
+  <main>
+
+    <!-- ── Intro en español ──────────────────── -->
+    <div class="intro-es-wrap">
+      <div class="intro-es">
+        <div class="intro-es-label">🇪🇸 Para empezar</div>
+        <p class="intro-es-body"><em>Venir de</em> es igual que en español: <strong>venir de</strong> un lugar = el <strong>origen</strong>. La diferencia está en el artículo que va pegado al <em>de</em>. Tres cosas para no olvidar: <strong>(1)</strong> <em>de + le</em> se contrae en <strong>du</strong> y <em>de + les</em> en <strong>des</strong> — como nuestro « del », pero también en plural (je viens <em>du</em> Japon, <em>des</em> États-Unis) ; <strong>(2)</strong> con los <strong>países femeninos</strong> y las <strong>ciudades</strong> va solo <em>de / d'</em>, sin artículo (je viens <em>de</em> France, <em>d'</em>Italie, <em>de</em> Paris) ; <strong>(3)</strong> <em>venir de</em> es el <strong>origen</strong> y <em>aller à</em> el <strong>destino</strong>. Al final, el mismo <em>de</em> sirve para decir de quién es algo: <em>le chien de Mina</em>. Tocá ▶ para escuchar.</p>
+        <p class="intro-es-body" style="margin-top:.55rem;">💡 Leé primero en francés. Si algo no se entiende, tocá el botón <strong>ES</strong> que hay en cada explicación y en cada ejercicio — te lo cuenta en español. El botón <strong>ES</strong> de la barra de arriba los abre o cierra todos de una vez. <em>Las frases de ejemplo y los ejercicios no se traducen a propósito</em>: ahí está el aprendizaje.</p>
+      </div>
+    </div>
+
+    <!-- ── Venir ───────────────────────────────── -->
+    <section id="venir" class="lesson-section" style="border-top:none;">
+      <div class="wrap">
+        <div class="section-kicker">Observe</div>
+        <h2 class="section-title">Le verbe <em>venir</em></h2>
+        <p class="section-sub">Un verbe irrégulier. Touchez une case pour l'écouter.</p>
+
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead>
+              <tr><th></th><th>venir</th><th>exemple</th></tr>
+            </thead>
+            <tbody>
+              <tr><th>je</th>          <td class="spk" data-say="je viens"><b>viens</b></td>     <td class="spk wrap-cell">Je <b>viens de</b> Suisse.</td></tr>
+              <tr><th>tu</th>          <td class="spk" data-say="tu viens"><b>viens</b></td>     <td class="spk wrap-cell">Tu <b>viens d'</b>Espagne.</td></tr>
+              <tr><th>il / elle</th>   <td class="spk" data-say="il vient"><b>vient</b></td>     <td class="spk wrap-cell">Il <b>vient de</b> Grèce. Elle <b>vient du</b> Portugal.</td></tr>
+              <tr><th>nous</th>        <td class="spk" data-say="nous venons"><b>venons</b></td> <td class="spk wrap-cell">Nous <b>venons des</b> États-Unis.</td></tr>
+              <tr><th>vous</th>        <td class="spk" data-say="vous venez"><b>venez</b></td>   <td class="spk wrap-cell">Vous <b>venez du</b> Canada.</td></tr>
+              <tr><th>ils / elles</th> <td class="spk" data-say="ils viennent"><b>viennent</b></td><td class="spk wrap-cell">Ils <b>viennent de</b> Côte d'Ivoire. Elles <b>viennent du</b> Togo.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="attn-box" data-es="Ojo con la pronunciación. <b>viens</b> y <b>vient</b> suenan <b>igual</b> (la <em>s</em> y la <em>t</em> finales no se pronuncian), con el sonido nasal « ien ». En <b>venons</b> y <b>venez</b> la primera sílaba es una <em>e</em> muy corta, casi muda. Y en <b>viennent</b> la nasal desaparece: suena « vién », con la <em>n</em> bien marcada — la terminación <em>-ent</em> no se pronuncia.">
+          <div class="attn-label">⚠ Prononciation</div>
+          <b>viens</b> = <b>vient</b> : même son « ien » (le <em>s</em> et le <em>t</em> sont muets).
+          <span class="rb-ex">Mais <b>viennent</b> se prononce [vjɛn] : on entend le <em>n</em>, et <em>-ent</em> est muet.</span>
+        </div>
+
+        <h2 class="section-title" style="margin-top:2.2rem;">D'où viennent les fromages ?</h2>
+        <p class="section-sub">Écoutez : <em>de</em>, <em>d'</em>, <em>du</em> ou <em>des</em> ?</p>
+        <div id="fromageList"></div>
+      </div>
+    </section>
+
+    <!-- ── De + article ────────────────────────── -->
+    <section id="contractions" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Point clé</div>
+        <h2 class="section-title">De + article : <em>du</em>, <em>des</em></h2>
+        <p class="section-sub"><em>de</em> et l'article se collent ensemble.</p>
+
+        <div class="formula-grid">
+          <div class="formula tight">
+            <span class="f-tok f-neg">de</span><span class="f-plus">+</span><span class="f-tok f-verb">le</span><span class="f-eq">=</span><span class="f-tok f-res">du</span>
+          </div>
+          <div class="formula tight">
+            <span class="f-tok f-neg">de</span><span class="f-plus">+</span><span class="f-tok f-verb">les</span><span class="f-eq">=</span><span class="f-tok f-res">des</span>
+          </div>
+          <div class="formula tight">
+            <span class="f-tok f-neg">de</span><span class="f-plus">+</span><span class="f-tok f-verb">la</span><span class="f-eq">=</span><span class="f-tok f-res">de la</span>
+          </div>
+          <div class="formula tight">
+            <span class="f-tok f-neg">de</span><span class="f-plus">+</span><span class="f-tok f-verb">l'</span><span class="f-eq">=</span><span class="f-tok f-res">de l'</span>
+          </div>
+        </div>
+
+        <div id="contrList"></div>
+
+        <div class="rule-box" data-es="<em>le</em> y <em>les</em> se « pegan » al <em>de</em> y forman una sola palabra: <b>du</b> y <b>des</b>. En español pasa lo mismo solo con el masculino singular (de + el = <b>del</b>); en francés también pasa en plural. <em>la</em> y <em>l'</em> no se pegan: quedan <b>de la</b> y <b>de l'</b>.">
+          <em>le</em> et <em>les</em> se contractent toujours : on ne dit <b>jamais</b> <del>de le</del> ni <del>de les</del>.
+          <span class="rb-ex"><del>Je viens de le Japon.</del> → Je viens <em>du</em> Japon.</span>
+          <span class="rb-ex"><em>la</em> et <em>l'</em> ne changent pas : je viens <em>de la</em> piscine, <em>de l'</em>école.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pays & villes ──────────────────────── -->
+    <section id="pays" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">À retenir</div>
+        <h2 class="section-title">Les pays et les villes</h2>
+        <p class="section-sub">Le genre du pays décide de la forme. Touchez ▶ pour écouter.</p>
+
+        <div class="rule-box" data-es="Con los países la regla cambia un poco. Países <b>masculinos</b> → <em>du</em> (le Japon → du Japon). Países <b>plurales</b> → <em>des</em> (les États-Unis → des États-Unis). Países <b>femeninos</b> (casi todos terminan en <em>-e</em>: la France, la Grèce) → solo <em>de</em>, <b>sin artículo</b>, o <em>d'</em> si empiezan con vocal (de France, d'Italie). Y las <b>ciudades</b> nunca llevan artículo: <em>de Paris</em>, <em>d'Athènes</em>.">
+          Pays <b>masculin</b> → <em>du</em> · pays <b>pluriel</b> → <em>des</em><br>
+          Pays <b>féminin</b> → <em>de</em> / <em>d'</em> (sans article !) · <b>ville</b> → <em>de</em> / <em>d'</em>
+          <span class="rb-ex">J'aime la Grèce. → Je viens <em>de</em> Grèce.</span>
+          <span class="rb-ex">J'aime l'Italie. → Je viens <em>d'</em>Italie.</span>
+          <span class="rb-ex">Tu viens <em>de</em> Paris ou <em>d'</em>Athènes ?</span>
+        </div>
+
+        <div class="pays-grid" id="paysGrid"></div>
+      </div>
+    </section>
+
+    <!-- ── Aller / venir ──────────────────────── -->
+    <section id="aller-venir" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Comparez</div>
+        <h2 class="section-title"><em>Venir de</em> ≠ <em>aller à</em></h2>
+        <p class="section-sub">L'origine et la destination.</p>
+
+        <div class="rule-box" data-es="Son opuestos. <b>Venir de</b> indica el <b>origen</b>: de dónde llegás. <b>Aller à</b> indica el <b>destino</b>: adónde vas. Si estás en Lyon y viajás a París: <em>je vais à Paris</em>. Cuando volvés de París: <em>je viens de Paris</em>.">
+          « <em>Venir de</em> » indique <b>l'origine</b>. « <em>Aller à</em> » indique <b>la destination</b>.
+          <span class="rb-ex">Je vais <em>à</em> Paris. ✈ Je viens <em>de</em> Paris.</span>
+        </div>
+
+        <h2 class="section-title" style="margin-top:2rem;">Les deux verbes</h2>
+        <p class="section-sub">Touchez une case pour l'écouter.</p>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>aller</th><th>venir</th></tr></thead>
+            <tbody>
+              <tr><th>je</th>          <td class="spk" data-say="je vais">vais</td>     <td class="spk" data-say="je viens">viens</td></tr>
+              <tr><th>tu</th>          <td class="spk" data-say="tu vas">vas</td>       <td class="spk" data-say="tu viens">viens</td></tr>
+              <tr><th>il / elle</th>   <td class="spk" data-say="il va">va</td>         <td class="spk" data-say="il vient">vient</td></tr>
+              <tr><th>nous</th>        <td class="spk" data-say="nous allons">allons</td><td class="spk" data-say="nous venons">venons</td></tr>
+              <tr><th>vous</th>        <td class="spk" data-say="vous allez">allez</td> <td class="spk" data-say="vous venez">venez</td></tr>
+              <tr><th>ils / elles</th> <td class="spk" data-say="ils vont">vont</td>    <td class="spk" data-say="ils viennent">viennent</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="section-title" style="margin-top:2rem;">À ou de ?</h2>
+        <p class="section-sub">Le même lieu, dans les deux sens.</p>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>aller à…</th><th>venir de…</th></tr></thead>
+            <tbody>
+              <tr><th>le</th>     <td class="spk">Je vais <b>au</b> cinéma.</td>        <td class="spk">Je viens <b>du</b> cinéma.</td></tr>
+              <tr><th>la</th>     <td class="spk">Je vais <b>à la</b> piscine.</td>     <td class="spk">Je viens <b>de la</b> piscine.</td></tr>
+              <tr><th>l'</th>     <td class="spk">Je vais <b>à l'</b>école.</td>        <td class="spk">Je viens <b>de l'</b>école.</td></tr>
+              <tr><th>les</th>    <td class="spk">Je vais <b>aux</b> États-Unis.</td>   <td class="spk">Je viens <b>des</b> États-Unis.</td></tr>
+              <tr><th>ville</th>  <td class="spk">Je vais <b>à</b> Paris.</td>          <td class="spk">Je viens <b>de</b> Paris.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="attn-box" data-es="Es la misma lógica de un lado y del otro: <em>à + le</em> = <b>au</b> y <em>à + les</em> = <b>aux</b>, igual que <em>de + le</em> = <b>du</b> y <em>de + les</em> = <b>des</b>. Con <em>la</em> y <em>l'</em> no se contrae nada.">
+          <div class="attn-label">⚠ Même logique</div>
+          <em>à + le</em> = <b>au</b> · <em>à + les</em> = <b>aux</b> — comme <em>de + le</em> = <b>du</b> · <em>de + les</em> = <b>des</b>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Possession ─────────────────────────── -->
+    <section id="possession" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Encore « de »</div>
+        <h2 class="section-title">La possession</h2>
+        <p class="section-sub">Pour dire à qui est quelque chose.</p>
+
+        <div class="rule-box" data-es="El mismo <em>de</em> sirve para decir <b>de quién es</b> algo, igual que en español: « el perro <b>de</b> Mina ». Y valen las mismas contracciones: <em>de + le</em> = <b>du</b> (el escritorio <b>del</b> dentista), <em>de + les</em> = <b>des</b>. Delante de un nombre propio va solo <em>de</em> (o <em>d'</em> si empieza con vocal: <em>d'Anita</em>).">
+          On exprime la possession avec <em>de / d'</em>, <em>du</em>, <em>de la</em>, <em>de l'</em>, <em>des</em>.
+        </div>
+
+        <div id="possList"></div>
+      </div>
+    </section>
+
+    <!-- ── Exercices ───────────────────────────── -->
+    <section id="exercices" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">À vous</div>
+        <h2 class="section-title">Exercices</h2>
+        <p class="section-sub">Dix exercices interactifs, dont deux de phonétique. Vérifiez vos réponses — la correction s'affiche si vous vous trompez.</p>
+
+        <!-- Ex 1 -->
+        <div class="ex-card" data-es="Elegí la forma correcta del verbo <em>venir</em>. Mirá el <b>sujeto</b> de cada frase: <em>je</em> → viens, <em>il / elle / le parmesan</em> → vient, <em>nous</em> → venons, <em>vous</em> → venez, <em>ils / les koalas</em> → viennent. Hacé clic en una opción y después en « Vérifier ».">
+          <div class="ex-head">
+            <span class="ex-num">1</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Choisis la bonne réponse</span></div>
+            <span class="ex-instr">Regarde le sujet</span>
+          </div>
+          <div class="ex-body"><div id="ex1-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMC('ex1')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMC('ex1')">Réinitialiser</button>
+            <span class="score-chip" id="ex1-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 2 -->
+        <div class="ex-card" data-es="La palabra en negrita es una forma de <em>venir</em> con las <b>letras desordenadas</b>. Ordenalas y escribí el verbo bien conjugado en el hueco. Pista: fijate en el sujeto para saber qué forma buscás.">
+          <div class="ex-head">
+            <span class="ex-num">2</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Remets les lettres dans l'ordre</span></div>
+            <span class="ex-instr">nevis → viens</span>
+          </div>
+          <div class="ex-body"><div id="ex2-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkFill(ex2Data)">Vérifier</button>
+            <button class="btn-reset" onclick="resetFill('ex2')">Réinitialiser</button>
+            <span class="score-chip" id="ex2-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 3 -->
+        <div class="ex-card" data-es="Uní cada comienzo de frase (izquierda) con su final (derecha). Hacé clic en uno de cada lado: si es correcto quedan en verde. La clave es el artículo: <em>de la</em> va con un femenino, <em>de l'</em> con una palabra que empieza con vocal, <em>du</em> con un masculino y <em>des</em> con un plural. La (F) indica que <em>piscine</em> es femenino.">
+          <div class="ex-head">
+            <span class="ex-num">3</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Relie les propositions</span></div>
+            <span class="ex-instr">du / de la / de l' / des</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-tip">Clique un élément à gauche, puis son partenaire à droite.</p>
+            <div class="match-wrap" id="ex3-grid"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMatch('ex3')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMatch('ex3')">Réinitialiser</button>
+            <span class="score-chip" id="ex3-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 4 -->
+        <div class="ex-card" data-es="En el libro es un laberinto; acá ya te damos la salida: cada chico <b>vuelve</b> del lugar que ves al lado de su nombre. Escribí de dónde viene cada uno con <em>venir de</em>. Atención al artículo: <em>la plage</em> → <b>de la</b> plage, <em>l'école</em> → <b>de l'</b>école, <em>le parc</em> → <b>du</b> parc.">
+          <div class="ex-head">
+            <span class="ex-num">4</span>
+            <div class="ex-meta"><span class="ex-stars">★★</span><span class="ex-title">Écris d'où vient la personne</span></div>
+            <span class="ex-instr">Selim … vient …</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-example"><b>Exemple :</b> Mina 🏊 la piscine → <b>Mina vient de la piscine.</b></p>
+            <div id="ex4-body"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkSent('ex4')">Vérifier</button>
+            <button class="btn-reset" onclick="resetSent('ex4')">Réinitialiser</button>
+            <span class="score-chip" id="ex4-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 5 -->
+        <div class="ex-card" data-es="¿<em>Aller</em> o <em>venir</em>? Mirá la palabrita que viene <b>después</b> del hueco: si es <em>à / au / aux</em> es un destino → <b>aller</b>; si es <em>de / du / de la / des</em> es un origen → <b>venir</b>.">
+          <div class="ex-head">
+            <span class="ex-num">5</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Coche la bonne réponse</span></div>
+            <span class="ex-instr">à → aller · de → venir</span>
+          </div>
+          <div class="ex-body"><div id="ex5-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMC('ex5')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMC('ex5')">Réinitialiser</button>
+            <span class="score-chip" id="ex5-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 6 -->
+        <div class="ex-card" data-es="En el libro se pinta del mismo color; acá se une con clic, igual que en el ejercicio 3. Juntá cada comienzo con el dueño correcto. Fijate en el final del comienzo: <em>de la</em> pide un sustantivo femenino, <em>du</em> uno masculino, <em>d'</em> un nombre que empieza con vocal y <em>de</em> un nombre que empieza con consonante.">
+          <div class="ex-head">
+            <span class="ex-num">6</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Associe les propositions qui vont ensemble</span></div>
+            <span class="ex-instr">La possession</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-tip">Clique un élément à gauche, puis son partenaire à droite.</p>
+            <div class="match-wrap" id="ex6-grid"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMatch('ex6')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMatch('ex6')">Réinitialiser</button>
+            <span class="score-chip" id="ex6-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 7 -->
+        <div class="ex-card" data-es="Para cada lugar escribí dos frases: una con <em>aller</em> (vas hacia el lugar) y otra con <em>venir</em> (volvés del lugar). El sujeto ya está puesto; escribí el resto. Recordá: <em>le</em> → <b>au</b> / <b>du</b>, <em>la</em> → <b>à la</b> / <b>de la</b>, <em>l'</em> → <b>à l'</b> / <b>de l'</b>, <em>les</em> → <b>aux</b> / <b>des</b>.">
+          <div class="ex-head">
+            <span class="ex-num">7</span>
+            <div class="ex-meta"><span class="ex-stars">★★</span><span class="ex-title">Complète le tableau</span></div>
+            <span class="ex-instr">Aller et venir</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-example"><b>Exemple :</b> L'opéra Garnier → <b>Je vais à l'opéra Garnier.</b> / <b>Je viens de l'opéra Garnier.</b></p>
+            <div id="ex7-body"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkSent('ex7')">Vérifier</button>
+            <button class="btn-reset" onclick="resetSent('ex7')">Réinitialiser</button>
+            <span class="score-chip" id="ex7-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 8 -->
+        <div class="ex-card" data-es="Completá cada hueco con la preposición y el artículo que correspondan: <em>au, à la, à l', aux, à</em> después de <em>aller</em>; <em>du, de la, de l', des, de</em> después de <em>venir</em>. Ojo: en la frase g, el segundo hueco no es un lugar sino un <b>dueño</b> (el perro <b>de</b> Lassana).">
+          <div class="ex-head">
+            <span class="ex-num">8</span>
+            <div class="ex-meta"><span class="ex-stars">★★</span><span class="ex-title">Complète les phrases</span></div>
+            <span class="ex-instr">à … ou de … ?</span>
+          </div>
+          <div class="ex-body"><div id="ex8-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMulti()">Vérifier</button>
+            <button class="btn-reset" onclick="resetMulti()">Réinitialiser</button>
+            <span class="score-chip" id="ex8-score"></span>
+          </div>
+        </div>
+
+        <!-- Ex 9 — Phonétique -->
+        <div class="ex-card" data-es="Ya aprendiste a pronunciar « en » (como en <em>dentiste</em>). Ahora escuchá el sonido « <b>ien</b> » [jɛ̃] de <em>je viens</em>: una <em>i</em> corta seguida de una nasal parecida a la de « pan » pero más abierta. Nada que escribir: tocá ▶, escuchá y repetí en voz alta.">
+          <div class="ex-head">
+            <span class="ex-num">9</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Phonétique · Écoute et répète</span></div>
+            <span class="ex-instr">Le son « ien »</span>
+          </div>
+          <div class="ex-body"><div id="ex9-body"></div></div>
+        </div>
+
+        <!-- Ex 10 — Phonétique -->
+        <div class="ex-card" data-es="Tocá ▶ y escuchá la palabra sin leerla. ¿Oís el sonido de <em>dentiste</em> (« en / an », boca más abierta y redonda) o el de <em>je viens</em> (« ien », empieza con una <em>i</em>)? Marcá una columna y después « Vérifier »: ahí aparece la palabra escrita.">
+          <div class="ex-head">
+            <span class="ex-num">10</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Phonétique · Écoute et coche</span></div>
+            <span class="ex-instr">en / an ou ien ?</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-tip">Écoute le mot, puis choisis : <u>en</u>/<u>an</u> comme dans « d<u>en</u>tiste » ou <u>ien</u> comme dans « je v<u>ien</u>s ».</p>
+            <div id="ex10-body"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMC('ex10')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMC('ex10')">Réinitialiser</button>
+            <span class="score-chip" id="ex10-score"></span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════ FOOTER ═══════════════════════════════════════ -->
+  <footer>
+    <p class="colophon">Grammaire A1–A2 · Leçon 8 — <em>Venir de</em>. Audio via Web Speech API / Google TTS. Fuente : 8.Venirde.pdf.</p>
+    <a href="../index.html" class="back-link">Portada del curso</a>
+  </footer>
+
+  <div class="audio-status" id="audioStatus"></div>
+
+  <script src="../shared.js"></script>
+  <script>
+  /* ══════════════════════════════════════════════════════
+     DATOS — inline (sin fetch, funciona con file://)
+     Fuente: 8.Venirde.pdf (Leçon 8, pp. 47-51).
+  ══════════════════════════════════════════════════════ */
+
+  // D'où viennent les fromages ? (ilustración p. 47)
+  const FROMAGES = [
+    "Le camembert vient <b>de</b> France.",
+    "La feta vient <b>de</b> Grèce.",
+    "Le cheddar vient <b>d'</b>Angleterre.",
+    "Le parmesan vient <b>d'</b>Italie.",
+    "Le gouda et l'edam viennent <b>des</b> Pays-Bas."
+  ];
+
+  // de + article (p. 47)
+  const CONTR_PAIRS = [
+    ["Je visite le Japon.",        "Je viens <b>du</b> Japon."],
+    ["Je visite les États-Unis.",  "Je viens <b>des</b> États-Unis."],
+    ["Je vais à la piscine.",      "Je viens <b>de la</b> piscine."],
+    ["Je vais à l'opéra.",         "Je viens <b>de l'</b>opéra."]
+  ];
+
+  // Pays et villes : [título de la columna, forma, lista de lugares]
+  const PAYS = [
+    ['Pays masculins', 'du',  ['Japon', 'Portugal', 'Canada', 'Chili', 'Togo']],
+    ['Pays féminins',  'de',  ['France', 'Grèce', 'Suisse', 'Belgique', 'Chine']],
+    ['Féminins + voyelle', "d'",  ['Italie', 'Espagne', 'Angleterre', 'Australie', 'Égypte']],
+    ['Pays pluriels',  'des', ['États-Unis', 'Pays-Bas']],
+    ['Villes',         'de / d\'', ['Paris', 'Bombay', 'Glasgow', 'Athènes']]
+  ];
+
+  // Possession (p. 50)
+  const POSS = [
+    "C'est le bureau <b>du</b> dentiste.",
+    "C'est la voiture <b>de la</b> boulangère.",
+    "C'est le stylo <b>de l'</b>élève.",
+    "C'est le chien <b>de</b> Mina."
+  ];
+
+  /* ══════════════════════════════════════════════════════
+     OPCIÓN MÚLTIPLE — ej. 1, 5 y 10
+  ══════════════════════════════════════════════════════ */
+  const mcSets = {
+    ex1: { scoreId:'ex1-score', data:[
+      { ltr:'a', pre:'Je',            opts:['viens','vient'],     ans:'viens',    suf:'du Chili.' },
+      { ltr:'b', pre:'Les koalas',    opts:['venons','viennent'], ans:'viennent', suf:"d'Australie." },
+      { ltr:'c', pre:'Le parmesan',   opts:['vient','viennent'],  ans:'vient',    suf:"d'Italie." },
+      { ltr:'d', pre:'Nous',          opts:['venons','venez'],    ans:'venons',   suf:'de Belgique.' },
+      { ltr:'e', pre:'Vous',          opts:['vient','venez'],     ans:'venez',    suf:'de Bombay.' }
+    ]},
+    ex5: { scoreId:'ex5-score', data:[
+      { ltr:'a', pre:'Je',     opts:['vais','viens'],       ans:'vais',     suf:"à l'école." },
+      { ltr:'b', pre:'Je',     opts:['vais','viens'],       ans:'viens',    suf:'des Pays-Bas.' },
+      { ltr:'c', pre:'Nous',   opts:['allons','venons'],    ans:'allons',   suf:'au cinéma.' },
+      { ltr:'d', pre:'Elles',  opts:['vont','viennent'],    ans:'viennent', suf:'de la piscine.' },
+      { ltr:'e', pre:'Vous',   opts:['allez','venez'],      ans:'venez',    suf:'de Chine ?' }
+    ]},
+    // Phonétique: el audio del libro (piste 19) no está disponible;
+    // se usan palabras propias con los dos sonidos.
+    ex10: { scoreId:'ex10-score', data:[
+      { ltr:'a', say:'bien',     opts:['en / an','ien'], ans:'ien' },
+      { ltr:'b', say:'enfant',   opts:['en / an','ien'], ans:'en / an' },
+      { ltr:'c', say:'il vient', opts:['en / an','ien'], ans:'ien' },
+      { ltr:'d', say:'maman',    opts:['en / an','ien'], ans:'en / an' },
+      { ltr:'e', say:'italien',  opts:['en / an','ien'], ans:'ien' },
+      { ltr:'f', say:'trente',   opts:['en / an','ien'], ans:'en / an' }
+    ]}
+  };
+  const mcSel = {};
+
+  /* ══════════════════════════════════════════════════════
+     RELIER — ej. 3 y 6
+  ══════════════════════════════════════════════════════ */
+  const matchDefs = {
+    ex3: { gridId:'ex3-grid', scoreId:'ex3-score',
+      left:  ['Elles viennent de la', "Je viens de l'", 'Nous venons du', 'Vous venez des'],
+      right: ['Canada.', 'piscine. (F)', 'opéra.', 'îles Sandwich.'],
+      correct: {
+        'Elles viennent de la': 'piscine. (F)',
+        "Je viens de l'":       'opéra.',
+        'Nous venons du':       'Canada.',
+        'Vous venez des':       'îles Sandwich.'
+      }
+    },
+    ex6: { gridId:'ex6-grid', scoreId:'ex6-score',
+      left:  ["C'est le stylo de", "C'est la maison de la", "C'est le chien du", "C'est la chambre d'"],
+      right: ['Anita.', 'professeur.', 'boulangère.', 'Mario.'],
+      correct: {
+        "C'est le stylo de":     'Mario.',
+        "C'est la maison de la": 'boulangère.',
+        "C'est le chien du":     'professeur.',
+        "C'est la chambre d'":   'Anita.'
+      }
+    }
+  };
+
+  /* ══════════════════════════════════════════════════════
+     RELLENAR — ej. 2 (anagramas)
+  ══════════════════════════════════════════════════════ */
+  const ex2Data = { bodyId:'ex2-body', scoreId:'ex2-score', items:[
+    { ltr:'a', pre:'Je <b>nevis</b> du Portugal. → Je',                 suf:'du Portugal.', ans:['viens'] },
+    { ltr:'b', pre:'La feta <b>tiven</b> de Grèce. → La feta',          suf:'de Grèce.',    ans:['vient'] },
+    { ltr:'c', pre:"Albert et Timo <b>tenvinen</b> d'Allemagne. → Albert et Timo", suf:"d'Allemagne.", ans:['viennent'] },
+    { ltr:'d', pre:"Nous <b>svonne</b> d'Égypte. → Nous",               suf:"d'Égypte.",    ans:['venons'] },
+    { ltr:'e', pre:'Vous <b>zneve</b> de la cuisine. → Vous',           suf:'de la cuisine.', ans:['venez'] }
+  ]};
+  const ALL_FILL = { ex2: ex2Data };
+
+  /* ══════════════════════════════════════════════════════
+     FRASE LIBRE — ej. 4 y 7
+     sol = respuesta modelo · alt = otras aceptadas
+     fixed = sujeto ya escrito delante del campo
+  ══════════════════════════════════════════════════════ */
+  // Ej. 4: laberinto resuelto (Selim ← plage, Loïs ← école, Dina ← parc)
+  const sentSets = {
+    ex4: {
+      bodyId:'ex4-body', scoreId:'ex4-score',
+      items:[
+        { ltr:'a', q:'Selim <span class="clue"><span class="emo">🏖️</span> la plage</span>', fixed:'Selim', sol:'Selim vient de la plage.' },
+        { ltr:'b', q:'Loïs <span class="clue"><span class="emo">🏫</span> l\'école</span>',   fixed:'Loïs',  sol:"Loïs vient de l'école." },
+        { ltr:'c', q:'Dina <span class="clue"><span class="emo">🌳</span> le parc</span>',    fixed:'Dina',  sol:'Dina vient du parc.' }
+      ]
+    },
+    ex7: {
+      bodyId:'ex7-body', scoreId:'ex7-score',
+      items:[
+        { ltr:'a', q:'<b>Le Louvre</b> · aller',               fixed:'Nous',  sol:'Nous allons au Louvre.' },
+        { ltr:'a', q:'<b>Le Louvre</b> · venir',               fixed:'Nous',  sol:'Nous venons du Louvre.',  key:'a2' },
+        { ltr:'b', q:"<b>L'Alhambra</b> · aller",              fixed:'Tu',    sol:"Tu vas à l'Alhambra." },
+        { ltr:'b', q:"<b>L'Alhambra</b> · venir",              fixed:'Tu',    sol:"Tu viens de l'Alhambra.", key:'b2' },
+        { ltr:'c', q:'<b>La tour Eiffel</b> · aller',          fixed:'Elles', sol:'Elles vont à la tour Eiffel.' },
+        { ltr:'c', q:'<b>La tour Eiffel</b> · venir',          fixed:'Elles', sol:'Elles viennent de la tour Eiffel.', key:'c2' },
+        { ltr:'d', q:'<b>Les jardins botaniques</b> · aller',  fixed:'Vous',  sol:'Vous allez aux jardins botaniques.' },
+        { ltr:'d', q:'<b>Les jardins botaniques</b> · venir',  fixed:'Vous',  sol:'Vous venez des jardins botaniques.', key:'d2' }
+      ]
+    }
+  };
+
+  /* ══════════════════════════════════════════════════════
+     VARIOS HUECOS — ej. 8 (cada ___ es un hueco)
+  ══════════════════════════════════════════════════════ */
+  const ex8Data = { bodyId:'ex8-body', scoreId:'ex8-score', items:[
+    { ltr:'a', text:'Aurélia va ___ stade et ___ piscine.',                     ans:[['au'], ['à la']] },
+    { ltr:'b', text:'Nicolas vient ___ Glasgow en Écosse.',                     ans:[['de']] },
+    { ltr:'c', text:"Nous venons ___ boulangerie et nous allons ___ école.",    ans:[['de la'], ["à l'"]] },
+    { ltr:'d', text:'Andrea va ___ plage et ___ cinéma.',                       ans:[['à la'], ['au']] },
+    { ltr:'e', text:'Ils viennent ___ supermarché.',                            ans:[['du']] },
+    { ltr:'f', text:'Elles vont ___ école ___ États-Unis.',                     ans:[["à l'"], ['aux']] },
+    { ltr:'g', text:'Fatou va ___ parc avec le chien ___ Lassana.',             ans:[['au'], ['de']] }
+  ]};
+
+  // Fonética — ej. 9 (piste 18)
+  const EX9 = ['Le chien', 'Je viens', 'Tu viens', "C'est bien", 'Il est canadien'];
+
+  /* ══════════════════════════════════════════════════════
+     RENDER — bloques informativos
+  ══════════════════════════════════════════════════════ */
+  function audioBtn(text) {
+    const btn = document.createElement('button');
+    btn.className = 'mini-audio';
+    btn.textContent = '▶';
+    btn.title = 'Écouter';
+    btn.addEventListener('click', () => speak(typeof text === 'function' ? text() : text, btn));
+    return btn;
+  }
+
+  function renderPhrases(targetId, arr) {
+    const box = document.getElementById(targetId);
+    arr.forEach(html => {
+      const row = document.createElement('div');
+      row.className = 'ex-phrase';
+      const t = document.createElement('span');
+      t.className = 'exp-text';
+      t.innerHTML = html;
+      row.appendChild(t);
+      row.appendChild(audioBtn(() => t.textContent));
+      box.appendChild(row);
+    });
+  }
+
+  function renderPairs(targetId, pairs) {
+    const box = document.getElementById(targetId);
+    pairs.forEach(([a, b]) => {
+      const row = document.createElement('div');
+      row.className = 'tr-pair';
+      const ea = document.createElement('span'); ea.className = 'tr-a'; ea.textContent = a;
+      const ar = document.createElement('span'); ar.className = 'tr-arrow'; ar.textContent = '→';
+      const eb = document.createElement('span'); eb.className = 'tr-b'; eb.innerHTML = b;
+      row.appendChild(ea); row.appendChild(ar); row.appendChild(eb);
+      row.appendChild(audioBtn(() => eb.textContent));
+      box.appendChild(row);
+    });
+  }
+
+  function renderPays() {
+    const grid = document.getElementById('paysGrid');
+    PAYS.forEach(([title, form, places]) => {
+      const col = document.createElement('div');
+      col.className = 'pays-col';
+      col.innerHTML = '<div class="pays-head">' + title + ' · <b>' + form + '</b></div>';
+      places.forEach(p => {
+        // "de / d'" (villes): d' delante de vocal
+        let f = form;
+        if (form.indexOf('/') !== -1) f = /^[aeiouéèêh]/i.test(p) ? "d'" : 'de';
+        const phrase = 'Je viens ' + (f === "d'" ? "d'" : f + ' ') + p + '.';
+        const row = document.createElement('div');
+        row.className = 'pays-row';
+        const t = document.createElement('span');
+        t.innerHTML = '<b>' + (f === "d'" ? "d'" : f + ' ') + '</b>' + p;
+        row.appendChild(t);
+        row.appendChild(audioBtn(phrase));
+        col.appendChild(row);
+      });
+      grid.appendChild(col);
+    });
+  }
+
+  // Celdas de tabla con audio: data-say o, si no hay, el texto visible
+  function setupSpeakCells() {
+    document.querySelectorAll('.art-table td.spk').forEach(td => {
+      td.title = 'Écouter';
+      td.addEventListener('click', () => speak(td.dataset.say || td.textContent, td));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════
+     NORMALIZACIÓN DE RESPUESTAS
+     Tolerante con: mayúsculas, acentos (teclados sin « à »),
+     œ, apóstrofos tipográficos, espacios y puntuación final.
+  ══════════════════════════════════════════════════════ */
+  // Marcas diacríticas combinantes (U+0300–U+036F), tras normalize('NFD')
+  const RX_DIACRITICS = new RegExp('[̀-ͯ]', 'g');
+
+  function normSent(s) {
+    return (s || '')
+      .toLowerCase()
+      .replace(/[’ʼ´`]/g, "'")
+      .replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+      .normalize('NFD').replace(RX_DIACRITICS, '')
+      .replace(/[.,;:!?"«»]/g, ' ')
+      .replace(/-/g, ' ')
+      .replace(/\s*'\s*/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  /* ══════════════════════════════════════════════════════
+     OPCIÓN MÚLTIPLE — genérico
+     item.say → botón ▶ y palabra oculta hasta verificar
+  ══════════════════════════════════════════════════════ */
+  function buildMC(id) {
+    const set = mcSets[id];
+    const body = document.getElementById(id + '-body');
+    body.innerHTML = '';
+    mcSel[id] = {};
+    set.data.forEach(item => {
+      const row = document.createElement('div');
+      row.className = item.say ? 'ph-row' : 'mc-item';
+      const ltr = document.createElement('span');
+      ltr.className = 'mc-prefix';
+      ltr.textContent = item.ltr + '.';
+      row.appendChild(ltr);
+      if (item.say) {
+        row.appendChild(audioBtn(item.say));
+        const w = document.createElement('span');
+        w.className = 'ph-word';
+        w.id = id + '-word-' + item.ltr;
+        w.textContent = '?';
+        row.appendChild(w);
+      } else if (item.pre) {
+        const pre = document.createElement('span');
+        pre.className = 'mc-text';
+        pre.textContent = item.pre;
+        row.appendChild(pre);
+      }
+      const optsEl = document.createElement('span');
+      optsEl.className = 'mc-opts';
+      optsEl.id = id + '-opts-' + item.ltr;
+      item.opts.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.className = 'mc-btn';
+        btn.textContent = opt;
+        btn.addEventListener('click', () => {
+          if (btn.disabled) return;
+          optsEl.querySelectorAll('.mc-btn').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          mcSel[id][item.ltr] = opt;
+        });
+        optsEl.appendChild(btn);
+      });
+      row.appendChild(optsEl);
+      if (item.suf) {
+        const suf = document.createElement('span');
+        suf.className = 'mc-text';
+        suf.textContent = item.suf;
+        row.appendChild(suf);
+      }
+      body.appendChild(row);
+    });
+  }
+
+  function checkMC(id) {
+    const set = mcSets[id];
+    let correct = 0;
+    set.data.forEach(item => {
+      const optsEl = document.getElementById(id + '-opts-' + item.ltr);
+      optsEl.querySelectorAll('.mc-btn').forEach(btn => {
+        const isSelected = btn.classList.contains('selected');
+        const isAns = btn.textContent === item.ans;
+        btn.classList.remove('selected');
+        btn.disabled = true;
+        if (isAns)           { btn.classList.add('ok'); if (isSelected) correct++; }
+        else if (isSelected) { btn.classList.add('err'); }
+      });
+      if (item.say) {
+        const w = document.getElementById(id + '-word-' + item.ltr);
+        w.textContent = item.say;
+        w.classList.add('show');
+      }
+    });
+    setChip(set.scoreId, correct, set.data.length);
+  }
+
+  function resetMC(id) {
+    buildMC(id);
+    clearChip(mcSets[id].scoreId);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     RELIER — genérico (feedback inmediato por par)
+  ══════════════════════════════════════════════════════ */
+  const matchState = {};
+
+  function buildMatch(id) {
+    const def = matchDefs[id];
+    matchState[id] = { sel: null, pairs: {} };
+    const grid = document.getElementById(def.gridId);
+    grid.innerHTML = '';
+    const leftCol  = document.createElement('div');
+    const rightCol = document.createElement('div');
+    leftCol.className = rightCol.className = 'match-col';
+    grid.appendChild(leftCol);
+    grid.appendChild(rightCol);
+    const rightShuffled = [...def.right].sort(() => Math.random() - .5);
+    def.left.forEach(txt => leftCol.appendChild(createMatchItem(txt, 'left', id)));
+    rightShuffled.forEach(txt => rightCol.appendChild(createMatchItem(txt, 'right', id)));
+  }
+
+  function createMatchItem(txt, side, exId) {
+    const el = document.createElement('div');
+    el.className = 'match-item';
+    el.dataset.val  = txt;
+    el.dataset.side = side;
+    el.dataset.ex   = exId;
+    el.textContent  = txt;
+    el.addEventListener('click', () => onMatchClick(el, exId));
+    return el;
+  }
+
+  function onMatchClick(el, exId) {
+    if (el.dataset.locked) return;
+    const state = matchState[exId];
+    const prev = state.sel;
+    if (!prev) { el.classList.add('sel'); state.sel = el; return; }
+    if (prev === el) { el.classList.remove('sel'); state.sel = null; return; }
+    if (prev.dataset.side === el.dataset.side) {
+      prev.classList.remove('sel'); el.classList.add('sel'); state.sel = el; return;
+    }
+    const leftEl  = prev.dataset.side === 'left' ? prev : el;
+    const rightEl = prev.dataset.side === 'left' ? el : prev;
+    prev.classList.remove('sel'); state.sel = null;
+    if (matchDefs[exId].correct[leftEl.dataset.val] === rightEl.dataset.val) {
+      leftEl.classList.add('ok'); rightEl.classList.add('ok');
+      leftEl.dataset.locked = rightEl.dataset.locked = '1';
+      state.pairs[leftEl.dataset.val] = rightEl.dataset.val;
+      // Se lee la frase completa al acertar
+      const l = leftEl.dataset.val;
+      speak(l + (l.endsWith("'") ? '' : ' ') + rightEl.dataset.val.replace(' (F)', ''));
+    } else {
+      [leftEl, rightEl].forEach(e => {
+        e.classList.add('err');
+        setTimeout(() => e.classList.remove('err'), 700);
+      });
+    }
+  }
+
+  function checkMatch(exId) {
+    const def = matchDefs[exId];
+    setChip(def.scoreId, Object.keys(matchState[exId].pairs).length, def.left.length);
+  }
+
+  function resetMatch(exId) {
+    buildMatch(exId);
+    clearChip(matchDefs[exId].scoreId);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     RELLENAR (un hueco) — genérico
+  ══════════════════════════════════════════════════════ */
+  function buildFill(data) {
+    const body = document.getElementById(data.bodyId);
+    body.innerHTML = '';
+    data.items.forEach(item => {
+      const row = document.createElement('div');
+      row.className = 'fi-item';
+      row.innerHTML = '<span class="fi-letter">' + item.ltr + '.</span>' +
+        (item.pre ? item.pre + ' ' : '') +
+        '<input type="text" class="fi-input" data-ltr="' + item.ltr + '" autocomplete="off" spellcheck="false" size="7"> ' +
+        item.suf;
+      body.appendChild(row);
+    });
+  }
+
+  // Con o sin apóstrofo, con o sin acento
+  function matchAns(val, ans) {
+    const v = normSent(val), a = normSent(ans);
+    return v === a || v.replace(/'/g, '') === a.replace(/'/g, '');
+  }
+
+  function checkFill(data) {
+    let correct = 0;
+    data.items.forEach(item => {
+      const inp = document.querySelector('#' + data.bodyId + ' [data-ltr="' + item.ltr + '"]');
+      inp.classList.remove('ok','err');
+      if (inp.value.trim() && item.ans.some(a => matchAns(inp.value, a))) { inp.classList.add('ok'); correct++; }
+      else { inp.classList.add('err'); }
+    });
+    setChip(data.scoreId, correct, data.items.length);
+  }
+
+  function resetFill(id) {
+    const data = ALL_FILL[id];
+    buildFill(data);
+    clearChip(data.scoreId);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     VARIOS HUECOS — ej. 8
+  ══════════════════════════════════════════════════════ */
+  function buildMulti() {
+    const data = ex8Data;
+    const body = document.getElementById(data.bodyId);
+    body.innerHTML = '';
+    data.items.forEach(item => {
+      const row = document.createElement('div');
+      row.className = 'fm-item';
+      const parts = item.text.split('___');
+      let html = '<span class="fi-letter">' + item.ltr + '.</span> ';
+      parts.forEach((p, i) => {
+        html += escapeHtml(p);
+        if (i < parts.length - 1) {
+          html += '<input type="text" class="fi-input" data-ltr="' + item.ltr + '" data-i="' + i + '" autocomplete="off" spellcheck="false" size="4">';
+        }
+      });
+      // solución completa (se muestra si hay error)
+      let k = 0;
+      const solved = item.text.replace(/___/g, () => item.ans[k++][0]).replace(/' /g, "'");
+      html += '<div class="fm-sol" id="ex8-sol-' + item.ltr + '">→ ' + escapeHtml(solved) + '</div>';
+      row.innerHTML = html;
+      body.appendChild(row);
+    });
+  }
+
+  function checkMulti() {
+    const data = ex8Data;
+    let correct = 0, total = 0;
+    data.items.forEach(item => {
+      let allOk = true;
+      item.ans.forEach((accepted, i) => {
+        total++;
+        const inp = document.querySelector('#' + data.bodyId + ' [data-ltr="' + item.ltr + '"][data-i="' + i + '"]');
+        inp.classList.remove('ok','err');
+        if (inp.value.trim() && accepted.some(a => matchAns(inp.value, a))) { inp.classList.add('ok'); correct++; }
+        else { inp.classList.add('err'); allOk = false; }
+      });
+      document.getElementById('ex8-sol-' + item.ltr).classList.toggle('show', !allOk);
+    });
+    setChip(data.scoreId, correct, total);
+  }
+
+  function resetMulti() {
+    buildMulti();
+    clearChip(ex8Data.scoreId);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     FRASE LIBRE — genérico (ej. 4 y 7)
+  ══════════════════════════════════════════════════════ */
+  function itemKey(item) { return item.key || item.ltr; }
+
+  function buildSent(id) {
+    const set  = sentSets[id];
+    const body = document.getElementById(set.bodyId);
+    body.innerHTML = '';
+    set.items.forEach(item => {
+      const k = itemKey(item);
+      const block = document.createElement('div');
+      block.className = 'sent-item';
+      block.innerHTML =
+        '<div class="sent-q"><span class="fi-letter">' + (item.key ? '' : item.ltr + '.') + '</span>' + item.q + '</div>' +
+        '<div class="sent-row">' +
+          '<span class="sent-arrow">→</span>' +
+          (item.fixed ? '<span class="sent-fixed">' + escapeHtml(item.fixed) + '</span>' : '') +
+          '<input type="text" class="sent-inp" data-k="' + k + '" autocomplete="off" spellcheck="false">' +
+        '</div>' +
+        '<div class="sent-sol" id="' + id + '-sol-' + k + '">' +
+          '<span class="sol-label">Réponse</span>' +
+          '<span class="sol-text"></span>' +
+        '</div>';
+      body.appendChild(block);
+      const solBox = block.querySelector('.sent-sol');
+      solBox.querySelector('.sol-text').textContent = item.sol;
+      solBox.appendChild(audioBtn(item.sol));
+    });
+  }
+
+  function checkSent(id) {
+    const set = sentSets[id];
+    let correct = 0;
+    set.items.forEach(item => {
+      const k   = itemKey(item);
+      const inp = document.querySelector('#' + set.bodyId + ' .sent-inp[data-k="' + k + '"]');
+      const sol = document.getElementById(id + '-sol-' + k);
+      let val = normSent(inp.value);
+      // si el alumno volvió a escribir el sujeto, no se duplica
+      if (item.fixed) {
+        const f = normSent(item.fixed);
+        if (val !== f && val.indexOf(f + ' ') !== 0) val = f + ' ' + val;
+      }
+      const accepted = [item.sol].concat(item.alt || []).map(normSent);
+      inp.classList.remove('ok','err');
+      sol.classList.remove('show');
+      if (normSent(inp.value) && accepted.indexOf(val) !== -1) { inp.classList.add('ok'); correct++; }
+      else { inp.classList.add('err'); sol.classList.add('show'); }
+    });
+    setChip(set.scoreId, correct, set.items.length);
+  }
+
+  function resetSent(id) {
+    buildSent(id);
+    clearChip(sentSets[id].scoreId);
+  }
+
+  /* ── Marcador ── */
+  function setChip(chipId, correct, total) {
+    const chip = document.getElementById(chipId);
+    chip.textContent = correct + '/' + total;
+    chip.className = 'score-chip ' + (correct === total ? 'good' : 'bad');
+  }
+  function clearChip(chipId) {
+    const chip = document.getElementById(chipId);
+    chip.textContent = ''; chip.className = 'score-chip';
+  }
+
+  /* ══════════════════════════════════════════════════════
+     AYUDA EN ESPAÑOL — glosas a demanda
+     Cada elemento con data-es recibe un botón "ES" que
+     despliega la explicación en español DEBAJO del texto
+     francés (nunca encima: primero se intenta en francés).
+     Se usa clic, no hover, para que funcione en celular.
+  ══════════════════════════════════════════════════════ */
+  const GLOSSES = [];
+
+  function setupGlosses() {
+    document.querySelectorAll('[data-es]').forEach(el => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'es-btn';
+      btn.textContent = 'ES';
+      btn.title = 'Ver la explicación en español';
+      btn.setAttribute('aria-expanded', 'false');
+
+      const gloss = document.createElement('div');
+      gloss.className = 'es-gloss';
+      gloss.innerHTML = '<span class="es-tag">🇪🇸 En español</span>' + el.getAttribute('data-es');
+
+      if (el.classList.contains('ex-card')) {
+        const head = el.querySelector('.ex-head');
+        head.appendChild(btn);
+        gloss.classList.add('in-card');
+        head.insertAdjacentElement('afterend', gloss);
+      } else {
+        const row = document.createElement('div');
+        row.className = 'es-row';
+        row.appendChild(btn);
+        el.insertAdjacentElement('afterend', row);
+        row.insertAdjacentElement('afterend', gloss);
+      }
+
+      btn.addEventListener('click', () => toggleGloss(btn, gloss));
+      GLOSSES.push({ btn, gloss });
+    });
+
+    const master = document.getElementById('esToggle');
+    master.addEventListener('click', () => {
+      const turnOn = GLOSSES.some(g => !g.gloss.classList.contains('show'));
+      GLOSSES.forEach(g => setGloss(g.btn, g.gloss, turnOn));
+      syncMaster();
+    });
+  }
+
+  function setGloss(btn, gloss, show) {
+    gloss.classList.toggle('show', show);
+    btn.classList.toggle('on', show);
+    btn.setAttribute('aria-expanded', String(show));
+  }
+
+  function toggleGloss(btn, gloss) {
+    setGloss(btn, gloss, !gloss.classList.contains('show'));
+    syncMaster();
+  }
+
+  function syncMaster() {
+    const shown = GLOSSES.filter(g => g.gloss.classList.contains('show')).length;
+    document.getElementById('esToggle').classList.toggle('on', shown === GLOSSES.length && shown > 0);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     SCROLL SPY
+  ══════════════════════════════════════════════════════ */
+  function setupScrollSpy() {
+    const links = document.querySelectorAll('.nav-links a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    sections.forEach(s => obs.observe(s));
+  }
+
+  /* ══════════════════════════════════════════════════════
+     INIT
+  ══════════════════════════════════════════════════════ */
+  renderPhrases('fromageList', FROMAGES);
+  renderPairs('contrList', CONTR_PAIRS);
+  renderPays();
+  renderPhrases('possList', POSS);
+  renderPhrases('ex9-body', EX9);
+  setupSpeakCells();
+  buildMC('ex1');
+  buildFill(ex2Data);
+  buildMatch('ex3');
+  buildSent('ex4');
+  buildMC('ex5');
+  buildMatch('ex6');
+  buildSent('ex7');
+  buildMulti();
+  buildMC('ex10');
+  setupGlosses();
+  setupScrollSpy();
+  </script>
+  <!-- Analytics: reemplazá gustavomoreirauy con el código de tu cuenta en goatcounter.com -->
+  <script data-goatcounter="https://gustavomoreirauy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
+</body>
+</html>

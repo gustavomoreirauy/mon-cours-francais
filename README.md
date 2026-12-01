@@ -12,7 +12,7 @@ vocabulario y situaciones, con audio y ejercicios interactivos.
 | Sección | Páginas |
 |---|---|
 | **Phonétique** | `cheatsheet` · `presentation` · `analyzer` · `recognizer` |
-| **Grammaire** | `être` · `avoir` · pronoms · `un/une/des` · `le/la/les` · la négation |
+| **Grammaire** | `être` · `avoir` · pronoms · `un/une/des` · `le/la/les` · la négation · `venir de` |
 | **Vocabulaire** | lexique |
 | **Situations** | petit-déjeuner · raconter son week-end |
 
