@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Test 1 de français A1 : révision des leçons 1 à 8 — être et avoir, un / une / des, le / la / les, la négation, à / au / chez, aller et venir de. 4 exercices interactifs avec score final.">
+  <title>Test 1 · Grammaire A1-A2 | Français</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared.css">
+  <style>
+    :root { --page-accent: var(--gold); }
+
+    body {
+      background-image:
+        radial-gradient(circle at 15% 8%,  rgba(202,138,4,.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 65%, rgba(5,150,105,.05) 0%, transparent 45%),
+        radial-gradient(circle at 50% 100%,rgba(234,88,12,.04) 0%, transparent 45%);
+    }
+
+    /* ── Layout ──────────────────────────────── */
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ── Hero ────────────────────────────────── */
+    header.hero {
+      padding: 4.5rem 2rem 3rem;
+      max-width: 860px;
+      margin: 0 auto;
+      border-bottom: 1px solid var(--rule);
+    }
+    .breadcrumb {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .breadcrumb span { color: var(--page-accent); font-weight: 700; }
+    .lesson-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      background: var(--page-accent);
+      color: #fff;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    h1.title {
+      font-family: var(--serif-display);
+      font-weight: 800;
+      font-size: clamp(2.6rem, 7.5vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 1.1rem;
+      font-variation-settings: "opsz" 144;
+    }
+    h1.title em { font-style: normal; color: var(--page-accent); }
+
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1rem; }
+    .pill {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: 2px;
+      border: 1.5px solid;
+    }
+    .pill-level { border-color: var(--gold); color: var(--gold); }
+    .pill-ne    { border-color: var(--primary); color: var(--primary); }
+    .pill-eli   { border-color: var(--secondary); color: var(--secondary); }
+    .pill-de    { border-color: var(--tertiary); color: var(--tertiary); }
+
+    /* ── Sticky Nav ──────────────────────────── */
+    nav.sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250,246,236,.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.8rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .nav-back {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--ink-faint);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--page-accent); }
+    .nav-brand {
+      font-family: var(--serif-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+      font-variation-settings: "opsz" 36;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      list-style: none;
+      flex: 1;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links li a {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--ink-faint);
+      text-decoration: none;
+      padding: 0.3rem 0.7rem;
+      border-radius: 2px;
+      white-space: nowrap;
+      transition: all .15s;
+    }
+    .nav-links li a:hover,
+    .nav-links li a.active { color: var(--page-accent); background: rgba(202,138,4,.1); }
+
+    /* ── Intro ES ────────────────────────────── */
+    .intro-es-wrap { max-width: 860px; margin: 0 auto; padding: 2rem 2rem 0; }
+    .intro-es {
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--ink-faint);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+    }
+    .intro-es-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 0.4rem;
+    }
+    .intro-es-body {
+      font-family: var(--serif-body);
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin: 0;
+    }
+    .intro-es-body strong { color: var(--ink); font-weight: 600; }
+    .intro-es-body em { color: var(--page-accent); font-style: italic; }
+
+    /* ── Section headings ────────────────────── */
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--page-accent);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+    .section-kicker::before { content: ""; width: 28px; height: 2px; background: var(--page-accent); }
+    h2.section-title {
+      font-family: var(--serif-display);
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 700;
+      font-variation-settings: "opsz" 36;
+      color: var(--ink);
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.02em;
+    }
+    .section-sub {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      color: var(--ink-faint);
+      margin-bottom: 1.25rem;
+    }
+    .lesson-section { padding: 3rem 0 1rem; border-top: 1px solid var(--rule-soft); }
+    .lesson-section:first-child { border-top: none; }
+
+    /* ── Formula strip ───────────────────────── */
+    .formula {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 1.15rem 1rem;
+      margin: 0.5rem 0 1.25rem;
+    }
+    .f-tok {
+      font-family: var(--serif-display);
+      font-variation-settings: "opsz" 36;
+      font-size: clamp(1.15rem, 3.6vw, 1.65rem);
+      font-weight: 700;
+      padding: 0.28rem 0.85rem;
+      border-radius: 4px;
+      letter-spacing: -0.01em;
+    }
+    .f-neg  { background: rgba(202,138,4,.14); color: var(--gold); border: 1.5px solid rgba(202,138,4,.45); }
+    .f-verb { background: var(--bg-deep); color: var(--ink); border: 1.5px solid var(--rule); }
+    .f-plus { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+
+    /* ── Article table ───────────────────────── */
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .art-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0 1.25rem;
+      font-family: var(--serif-body);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .art-table th, .art-table td {
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+      border: 1px solid var(--rule-soft);
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+    .art-table td.wrap-cell { white-space: normal; }
+    .art-table thead th, .art-table tbody th {
+      font-family: var(--mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      background: var(--bg-deep);
+    }
+    .art-table td b { color: var(--page-accent); }
+    .art-table td.spk { cursor: pointer; transition: background .15s; }
+    .art-table td.spk:hover { background: rgba(202,138,4,.08); }
+    .art-table td.aff { color: var(--ink-faint); }
+
+    /* ── Rule box ────────────────────────────── */
+    .rule-box {
+      background: rgba(202,138,4,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+    .rule-box b { color: var(--ink); }
+    .rule-box em { color: var(--page-accent); font-style: italic; font-weight: 600; }
+    .rule-box .rb-ex { display: block; margin-top: 0.3rem; }
+    .rule-box del { color: var(--ink-faint); }
+
+    .attn-box {
+      background: rgba(234,88,12,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--secondary);
+      border-radius: 3px;
+      padding: 0.85rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .attn-box .attn-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: 0.35rem;
+    }
+    .attn-box b { color: var(--ink); }
+    .attn-box em { color: var(--secondary); font-style: italic; font-weight: 600; }
+    .attn-box .rb-ex { display: block; margin-top: 0.3rem; }
+
+    /* ── Speech card (Nina) ──────────────────── */
+    .speech {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 0.95rem 1.15rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .speech-head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.55rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    .speech-name {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      flex: 1;
+    }
+    .speech-body {
+      font-family: var(--serif-body);
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+    .speech-body b { color: var(--page-accent); }
+
+    /* ── Transform pairs ─────────────────────── */
+    .tr-pair {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.55rem 0.7rem;
+      margin: 0.4rem 0;
+      flex-wrap: wrap;
+    }
+    .tr-a { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); }
+    .tr-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); }
+    .tr-b { font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); flex: 1; min-width: 12rem; }
+    .tr-b b { color: var(--page-accent); }
+    .tr-b u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Example phrases (with audio) ────────── */
+    .ex-phrase {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.7rem;
+      margin: 0.4rem 0;
+    }
+    .ex-phrase .exp-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .ex-phrase .exp-text b { color: var(--page-accent); }
+    .mini-audio {
+      flex-shrink: 0;
+      width: 1.7rem;
+      height: 1.7rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      background: var(--bg-deep);
+      color: var(--page-accent);
+      font-size: 0.66rem;
+      cursor: pointer;
+      transition: all .12s;
+    }
+    .mini-audio:hover { background: var(--page-accent); color: #fff; border-color: var(--page-accent); }
+
+    /* ── Vocabulary grid ─────────────────────── */
+    .voc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.5rem;
+    }
+    .voc-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.65rem;
+    }
+    .voc-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .voc-text .art-m { color: var(--primary); font-weight: 600; }
+    .voc-text .art-f { color: var(--accent); font-weight: 600; }
+    .voc-text .art-p { color: var(--tertiary); font-weight: 600; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--mono); font-size: 0.62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.8rem; }
+    .legend b { font-weight: 700; }
+    .legend .l-m b { color: var(--primary); }
+    .legend .l-f b { color: var(--accent); }
+    .legend .l-p b { color: var(--tertiary); }
+
+    /* ── Exercises ───────────────────────────── */
+    .ex-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 5px; margin: 1.25rem 0; overflow: hidden; }
+    .ex-head { display: flex; align-items: center; gap: 0.9rem; padding: 0.85rem 1.1rem; background: var(--bg-deep); border-bottom: 1px solid var(--rule); }
+    .ex-num { font-family: var(--serif-display); font-size: 1.8rem; font-weight: 800; line-height: 1; color: var(--page-accent); font-variation-settings: "opsz" 9; min-width: 2rem; }
+    .ex-meta { display: flex; flex-direction: column; gap: 0.1rem; }
+    .ex-stars { font-size: 0.72rem; color: var(--gold); letter-spacing: .05em; }
+    .ex-title { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+    .ex-instr { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); font-style: italic; margin-left: auto; }
+    @media (max-width: 560px) { .ex-instr { display: none; } }
+    .ex-body { padding: 1.1rem 1.25rem; }
+    .ex-foot { display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1.25rem; border-top: 1px solid var(--rule-soft); background: var(--bg); }
+    .ex-example {
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      color: var(--ink-faint);
+      background: var(--bg);
+      border: 1px dashed var(--rule);
+      border-radius: 3px;
+      padding: 0.45rem 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+    .ex-example b { color: var(--page-accent); font-weight: 600; }
+
+    .btn-check { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.95rem; border: none; border-radius: 3px; background: var(--page-accent); color: #fff; cursor: pointer; transition: all .2s; }
+    .btn-check:hover { filter: brightness(.88); }
+    .btn-reset { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.8rem; border: 1.5px solid var(--rule); border-radius: 3px; background: transparent; color: var(--ink-faint); cursor: pointer; transition: all .2s; }
+    .btn-reset:hover { border-color: var(--ink-soft); color: var(--ink-soft); }
+    .score-chip { font-family: var(--mono); font-size: 0.74rem; font-weight: 700; padding: 0.18rem 0.55rem; border-radius: 2px; background: var(--bg-deep); color: var(--ink-faint); margin-left: auto; min-width: 2.5rem; text-align: center; transition: all .3s; }
+    .score-chip.good { background: rgba(5,150,105,.14); color: var(--tertiary); }
+    .score-chip.bad  { background: rgba(234,88,12,.13);  color: var(--secondary); }
+
+    /* ── Ayuda en español (glosas a demanda) ── */
+    .es-btn {
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      line-height: 1;
+      padding: 0.24rem 0.42rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 2px;
+      background: var(--paper);
+      color: var(--ink-faint);
+      cursor: pointer;
+      transition: all .15s;
+      flex-shrink: 0;
+    }
+    .es-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .es-btn.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .es-row { display: flex; justify-content: flex-end; margin: -0.55rem 0 0.55rem; }
+    .ex-head .es-btn { margin-left: 0.6rem; }
+    .nav-es { margin-left: auto; }
+
+    .es-gloss {
+      display: none;
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--primary);
+      border-radius: 3px;
+      padding: 0.7rem 0.95rem;
+      margin: 0 0 1rem;
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+    .es-gloss.show { display: block; animation: fadeUp .18s ease-out; }
+    .es-gloss b  { color: var(--ink); font-weight: 600; }
+    .es-gloss em { color: var(--primary); font-weight: 600; }
+    .es-gloss .es-tag {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.3rem;
+    }
+    /* dentro de una tarjeta de ejercicio: a ras, sin margen exterior */
+    .es-gloss.in-card { margin: 0; border-radius: 0; border-top: none; border-right: none; }
+
+    /* Fill-in (short blanks) */
+    .fi-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.6; }
+    .fi-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .fi-input { border: none; border-bottom: 2px solid var(--rule); background: transparent; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); padding: 0.05rem 0.25rem; min-width: 4rem; outline: none; transition: border-color .2s; text-align: center; }
+    .fi-input:focus { border-bottom-color: var(--page-accent); }
+    .fi-input.ok    { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .fi-input.err   { border-bottom-color: var(--secondary); color: var(--secondary); }
+
+    /* Word order */
+    .wo-block { margin: 1.1rem 0; }
+    .wo-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); margin-bottom: 0.35rem; }
+    .wo-stage {
+      min-height: 2.4rem;
+      background: var(--bg);
+      border: 2px dashed var(--rule);
+      border-radius: 4px;
+      padding: 0.35rem 0.55rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      transition: border-color .2s, background .2s;
+    }
+    .wo-stage.has-items { border-style: solid; border-color: rgba(202,138,4,.4); }
+    .wo-stage.ok-s  { border-color: var(--tertiary); background: rgba(5,150,105,.05); }
+    .wo-stage.err-s { border-color: var(--secondary); background: rgba(234,88,12,.05); }
+    .wo-pool { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .wo-token {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      padding: 0.22rem 0.6rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 3px;
+      background: var(--paper);
+      cursor: pointer;
+      transition: all .15s;
+      color: var(--ink);
+      user-select: none;
+    }
+    .wo-pool .wo-token:hover { border-color: var(--page-accent); background: rgba(202,138,4,.08); }
+    .wo-pool .wo-token.used  { opacity: .28; pointer-events: none; }
+    .wo-stage .wo-token { border-color: var(--page-accent); background: rgba(202,138,4,.1); cursor: pointer; }
+    .wo-stage .wo-token:hover { border-color: var(--secondary); background: rgba(234,88,12,.08); }
+
+    /* Sentence writing */
+    .sent-item { margin: 0.85rem 0; padding-bottom: 0.8rem; border-bottom: 1px dashed var(--rule-soft); }
+    .sent-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .sent-q { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.55; }
+    .sent-q .fi-letter { margin-right: 0.35rem; }
+    .sent-q del { color: var(--ink-faint); text-decoration-color: var(--secondary); }
+    .sent-q .hearts { color: var(--accent); letter-spacing: 0.08em; }
+    .sent-q .hearts.no { color: var(--ink-faint); text-decoration: line-through; text-decoration-color: var(--secondary); }
+    .sent-row { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.4rem; padding-left: 1.45rem; }
+    .sent-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); flex-shrink: 0; }
+    .sent-fixed { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink-soft); flex-shrink: 0; }
+    .sent-inp {
+      flex: 1;
+      min-width: 6rem;
+      border: none;
+      border-bottom: 2px solid var(--rule);
+      background: transparent;
+      font-family: var(--serif-body);
+      font-size: 0.97rem;
+      color: var(--ink);
+      padding: 0.12rem 0.3rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .sent-inp:focus { border-bottom-color: var(--page-accent); }
+    .sent-inp.ok  { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .sent-inp.err { border-bottom-color: var(--secondary); color: var(--secondary); }
+    .sent-sol {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+      padding-left: 1.45rem;
+      font-family: var(--serif-body);
+      font-size: 0.89rem;
+      color: var(--tertiary);
+    }
+    .sent-sol.show { display: flex; }
+    .sent-sol .sol-label { font-family: var(--mono); font-size: 0.58rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); flex-shrink: 0; align-self: flex-start; padding-top: 0.22rem; }
+    .sent-sol .sol-text { flex: 1; }
+    .sent-sol .mini-audio { color: var(--tertiary); align-self: flex-start; }
+    .sent-sol .mini-audio:hover { background: var(--tertiary); border-color: var(--tertiary); color: #fff; }
+
+    .ex-tip { font-family: var(--serif-body); font-size: 0.85rem; color: var(--ink-faint); font-style: italic; margin-bottom: 0.9rem; }
+
+    /* ── Footer ──────────────────────────────── */
+    footer { margin-top: 5rem; border-top: 1px solid var(--rule); padding: 2.5rem 2rem; max-width: 860px; margin-left: auto; margin-right: auto; }
+    footer .colophon { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); line-height: 1.6; font-style: italic; }
+
+    @media (max-width: 640px) {
+      header.hero { padding: 3rem 1.25rem 2rem; }
+      .wrap { padding: 0 1.25rem; }
+      .nav-inner { padding: 0.8rem 1.25rem; }
+      .intro-es-wrap { padding: 2rem 1.25rem 0; }
+      .voc-grid { grid-template-columns: 1fr 1fr; }
+      .ex-body { padding: 1rem 0.9rem; }
+      .ex-foot { padding: 0.65rem 0.9rem; }
+      .sent-row, .sent-sol { padding-left: 0; }
+    }
+    @media (max-width: 560px) {
+      /* .ex-instr se oculta: el botón ES toma su lugar a la derecha */
+      .ex-head .es-btn { margin-left: auto; }
+    }
+
+    /* ══ Leçon 8 — estilos propios ═══════════════ */
+    .f-eq { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+    .f-res { background: rgba(5,150,105,.12); color: var(--tertiary); border: 1.5px solid rgba(5,150,105,.4); }
+    .formula.tight { margin: 0.4rem 0; padding: 0.7rem 1rem; }
+    .formula-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0.5rem 0 1.25rem; }
+    .formula-grid .formula { margin: 0; }
+    @media (max-width: 640px) { .formula-grid { grid-template-columns: 1fr; } }
+
+    .art-table td.spk em { color: var(--ink-faint); font-style: italic; }
+
+    /* Pays : 4 columnas (du / de / d' / des) */
+    .pays-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1rem; }
+    .pays-col { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+    .pays-head { font-family: var(--mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); background: var(--bg-deep); padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--rule); }
+    .pays-head b { color: var(--page-accent); font-size: 0.8rem; letter-spacing: 0.04em; text-transform: none; }
+    .pays-row { display: flex; align-items: center; gap: 0.5rem; padding: 0.38rem 0.75rem; border-bottom: 1px solid var(--rule-soft); font-family: var(--serif-body); font-size: 0.93rem; color: var(--ink); }
+    .pays-row:last-child { border-bottom: none; }
+    .pays-row span { flex: 1; }
+    .pays-row b { color: var(--page-accent); }
+
+    /* Opción múltiple (ej. 1, 5) */
+    .mc-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin: 0.7rem 0; font-family: var(--serif-body); font-size: 0.97rem; }
+    .mc-prefix { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .mc-text { color: var(--ink-soft); }
+    .mc-opts { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .mc-btn { font-family: var(--serif-body); font-size: 0.93rem; font-weight: 600; font-style: italic; padding: 0.25rem 0.7rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--bg-deep); color: var(--ink); cursor: pointer; transition: all .15s; }
+    .mc-btn:hover { border-color: var(--page-accent); background: var(--paper); }
+    .mc-btn.selected { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .mc-btn.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .mc-btn.err { border-color: var(--secondary); background: rgba(234,88,12,.1); color: var(--secondary); text-decoration: line-through; cursor: default; }
+    .mc-btn:disabled { cursor: default; }
+    .mc-btn:disabled:hover { background: inherit; }
+
+    /* Relier (ej. 3, 6) */
+    .match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: start; }
+    @media (max-width: 540px) { .match-wrap { grid-template-columns: 1fr; } }
+    .match-col { display: flex; flex-direction: column; gap: 0.45rem; }
+    .match-item { font-family: var(--serif-body); font-size: 0.95rem; padding: 0.5rem 0.85rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--paper); cursor: pointer; transition: all .15s; color: var(--ink); line-height: 1.4; user-select: none; }
+    .match-item:hover:not([data-locked]) { border-color: var(--page-accent); }
+    .match-item.sel { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .match-item.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .match-item.err { border-color: var(--secondary); background: rgba(234,88,12,.1); }
+
+    /* Pistas del laberinto (ej. 4) */
+    .clue { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--serif-body); color: var(--ink-faint); margin-left: 0.35rem; }
+    .clue .emo { font-size: 1.15rem; }
+
+    /* Rellenar con varios huecos (ej. 8) */
+    .fm-item { margin: 0.8rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 2; }
+    .fm-item .fi-input { min-width: 2.6rem; }
+    .fm-sol { display: none; font-size: 0.86rem; color: var(--tertiary); padding-left: 1.5rem; line-height: 1.5; }
+    .fm-sol.show { display: block; }
+
+    /* Phonétique (ej. 9, 10) */
+    .ph-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin: 0.55rem 0; }
+    .ph-word { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); font-style: italic; min-width: 5rem; }
+    .ph-word.show { color: var(--ink); font-style: normal; font-weight: 600; }
+    .ph-head { display: flex; gap: 0.6rem; margin: 0 0 0.4rem 4.4rem; font-family: var(--mono); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
+    .ph-head u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Volver a la portada (abajo) ────────── */
+    footer .back-link { margin-top: 1.1rem; }
+
+    /* ── Test 1: banco de palabras, repaso y bilan ── */
+    .word-bank { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .word-bank span { font-family: var(--mono); font-size: 0.8rem; font-weight: 600; color: var(--page-accent); background: rgba(202,138,4,.08); border: 1px solid rgba(202,138,4,.3); border-radius: 3px; padding: 0.15rem 0.5rem; }
+    .text-label { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 1.2rem 0 0.2rem; }
+    .text-label:first-of-type { margin-top: 0.2rem; }
+    .art-table td a { color: var(--page-accent); font-family: var(--mono); font-size: 0.78rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .art-table td a:hover { text-decoration: underline; }
+    .bilan-box { border: 1px solid var(--rule); border-left: 4px solid var(--page-accent); background: var(--bg-deep); padding: 1.2rem 1.4rem; margin-top: 0.5rem; }
+    .bilan-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+    .bilan-score { font-family: var(--serif-display); font-size: 2.4rem; font-weight: 700; color: var(--ink); margin: 0.8rem 0 0.2rem; display: none; }
+    .bilan-score.show { display: block; }
+    .bilan-score small { font-size: 1rem; color: var(--ink-faint); font-weight: 500; }
+    .bilan-detail { font-family: var(--mono); font-size: 0.78rem; color: var(--ink-faint); }
+    .bilan-msg { font-family: var(--serif-body); font-size: 1rem; color: var(--ink); margin-top: 0.6rem; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════ HERO ════════════════════════════════════════ -->
+  <header class="hero">
+    <div class="breadcrumb">
+      <span class="lesson-num-badge">T1</span>
+      Grammaire A1–A2 · <span>Test 1</span>
+    </div>
+    <h1 class="title">Test <em>1</em></h1>
+    <p class="lede">Le bilan des leçons 1 à 8 : <strong>être</strong> et <strong>avoir</strong>, les <strong>articles</strong>, la <strong>négation</strong>, <em>à</em>, <em>au</em>, <em>chez</em>… et <strong>aller</strong> / <strong>venir</strong>. Quatre exercices, un score final. Bonne chance !</p>
+    <div class="hero-pills">
+      <span class="pill pill-level">A1</span>
+      <span class="pill pill-ne">Révision</span>
+      <span class="pill pill-eli">4 exercices</span>
+      <span class="pill pill-de">Leçons 1–8</span>
+    </div>
+  </header>
+
+  <!-- ════ STICKY NAV ═══════════════════════════════════ -->
+  <nav class="sticky-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-back">← Accueil</a>
+      <span class="nav-brand">Test 1</span>
+      <ul class="nav-links">
+        <li><a href="#revision">Révision</a></li>
+        <li><a href="#ex-articles">1 · Articles</a></li>
+        <li><a href="#ex-negation">2 · Négation</a></li>
+        <li><a href="#ex-etre-avoir">3 · Être / avoir</a></li>
+        <li><a href="#ex-aller-venir">4 · Aller / venir</a></li>
+        <li><a href="#bilan">Bilan</a></li>
+      </ul>
+      <button type="button" class="es-btn nav-es" id="esToggle" title="Mostrar u ocultar todas las ayudas en español">ES</button>
+    </div>
+  </nav>
+
+  <!-- ════ MAIN ═════════════════════════════════════════ -->
+  <main>
+
+    <!-- ── Intro en español ──────────────────── -->
+    <div class="intro-es-wrap">
+      <div class="intro-es">
+        <div class="intro-es-label">🇪🇸 Para empezar</div>
+        <p class="intro-es-body">Este es el <strong>primer test</strong> del curso: repasa todo lo visto en las lecciones 1 a 8. No hay teoría nueva. Arriba tenés un <strong>resumen</strong> de lo que hay que saber, con un link a cada lección por si querés repasar. Después vienen los <strong>cuatro ejercicios</strong> del libro: podés corregir cada uno por separado o, al final, tocar <em>Corriger tout le test</em> para ver tu <strong>nota total</strong>.</p>
+        <p class="intro-es-body" style="margin-top:.55rem;">💡 Intentá hacerlo <em>sin</em> mirar el resumen ni las ayudas en español — es un test. El botón <strong>ES</strong> de cada ejercicio explica la consigna si no la entendés.</p>
+      </div>
+    </div>
+
+    <!-- ── Révision ─────────────────────────────── -->
+    <section id="revision" class="lesson-section" style="border-top:none;">
+      <div class="wrap">
+        <div class="section-kicker">Avant le test</div>
+        <h2 class="section-title">Ce qu'il faut savoir</h2>
+        <p class="section-sub">Un aide-mémoire des leçons 1 à 8. Touchez un exemple pour l'écouter.</p>
+
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Thème</th><th>À retenir</th><th>Exemple</th><th>Leçon</th></tr></thead>
+            <tbody>
+              <tr><th>Être</th><td class="wrap-cell">je <b>suis</b>, tu <b>es</b>, il <b>est</b>, nous <b>sommes</b>, vous <b>êtes</b>, ils <b>sont</b></td><td class="spk">Nous sommes grecs.</td><td><a href="01-etre.html">01 →</a></td></tr>
+              <tr><th>Avoir</th><td class="wrap-cell">j'<b>ai</b>, tu <b>as</b>, il <b>a</b>, nous <b>avons</b>, vous <b>avez</b>, ils <b>ont</b> — <i>avoir</i> faim, soif, froid, 8 ans</td><td class="spk">J'ai froid.</td><td><a href="02-avoir.html">02 →</a></td></tr>
+              <tr><th>Un, une, des</th><td class="wrap-cell">on parle d'une chose <b>pour la première fois</b></td><td class="spk">Il y a une trousse et des livres.</td><td><a href="04-un-une-des.html">04 →</a></td></tr>
+              <tr><th>Le, la, l', les</th><td class="wrap-cell">une chose <b>connue</b>, ou après <i>aimer</i>, <i>adorer</i>, <i>détester</i></td><td class="spk">Il aime le chocolat.</td><td><a href="05-le-la-les.html">05 →</a></td></tr>
+              <tr><th>La négation</th><td class="wrap-cell"><b>ne … pas</b> ; un / une / des → <b>de</b> / <b>d'</b> après la négation</td><td class="spk">Je n'ai pas de chat.</td><td><a href="06-la-negation.html">06 →</a></td></tr>
+              <tr><th>Aller à</th><td class="wrap-cell">à + le = <b>au</b> · à + les = <b>aux</b> · <b>à la</b> · <b>à l'</b> · une personne → <b>chez</b></td><td class="spk">Je vais au stade et chez Mamie.</td><td><a href="07-au-aux-en-chez.html">07 →</a></td></tr>
+              <tr><th>Venir de</th><td class="wrap-cell">de + le = <b>du</b> · de + les = <b>des</b> · pays féminin ou ville → <b>de</b> / <b>d'</b></td><td class="spk">Claudio vient d'Italie.</td><td><a href="08-venir-de.html">08 →</a></td></tr>
+              <tr><th>La possession</th><td class="wrap-cell">le / la / les + chose + <b>de</b> + personne</td><td class="spk">Le papa d'Anna.</td><td><a href="08-venir-de.html#possession">08 →</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Ex 1 ───────────────────────────────── -->
+    <section id="ex-articles" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Exercice 1</div>
+        <h2 class="section-title">Les articles et les prépositions</h2>
+
+        <div class="ex-card" data-es="Completá los dos textos con una de las palabras del recuadro. Algunas se usan varias veces. Pensá en cada hueco: ¿es una cosa nueva (<em>un, une, des</em>) o conocida / que te gusta (<em>le, la, l', les</em>)? ¿Es un lugar adonde vas (<em>à la, à l', au</em>) o una persona (<em>chez</em>)? ¿De dónde viene (<em>de, d'</em>)? ¿De quién es (<em>de</em>)? ¿Hay una negación (<em>pas de</em>)?">
+          <div class="ex-head">
+            <span class="ex-num">1</span>
+            <div class="ex-meta"><span class="ex-stars">★★</span><span class="ex-title">Complète le texte</span></div>
+            <span class="ex-instr">28 trous</span>
+          </div>
+          <div class="ex-body">
+            <div class="word-bank"><span>un</span><span>une</span><span>des</span><span>de</span><span>d'</span><span>l'</span><span>le</span><span>les</span><span>à la</span><span>à l'</span><span>au</span><span>chez</span></div>
+            <div class="text-label">A · Dimitri <span class="emo">🇬🇷</span></div>
+            <div id="ex1a-body"></div>
+            <div class="text-label">B · Anna <span class="emo">🦜</span></div>
+            <div id="ex1b-body"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMulti('ex1')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMulti('ex1')">Réinitialiser</button>
+            <span class="score-chip" id="ex1-score"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Ex 2 ───────────────────────────────── -->
+    <section id="ex-negation" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Exercice 2</div>
+        <h2 class="section-title">La négation</h2>
+
+        <div class="ex-card" data-es="Contestá que <b>no</b>, con una frase completa. Ojo con el sujeto: si te preguntan con <em>tu</em>, contestás con <em>je</em>; con <em>vous</em>, con <em>nous</em>. Y recordá que después de <em>ne … pas</em>, <em>un / une</em> se vuelve <b>de</b>: <em>Je n'ai pas <b>de</b> chat.</em> Para dos cosas: <em>pas de … ni de …</em>">
+          <div class="ex-head">
+            <span class="ex-num">2</span>
+            <div class="ex-meta"><span class="ex-stars">★★</span><span class="ex-title">Réponds aux questions</span></div>
+            <span class="ex-instr">Non, …</span>
+          </div>
+          <div class="ex-body"><div id="ex2-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkSent('ex2')">Vérifier</button>
+            <button class="btn-reset" onclick="resetSent('ex2')">Réinitialiser</button>
+            <span class="score-chip" id="ex2-score"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Ex 3 ───────────────────────────────── -->
+    <section id="ex-etre-avoir" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Exercice 3</div>
+        <h2 class="section-title"><em>Être</em> ou <em>avoir</em> ?</h2>
+
+        <div class="ex-card" data-es="Completá con <em>être</em> o <em>avoir</em> conjugado. Atención: en francés el hambre, la sed, el frío y la edad se <b>tienen</b> (<em>avoir</em>), igual que en español: <em>j'ai froid</em>, <em>elles ont 8 ans</em>. La nacionalidad, el nombre o cómo estás (cansado) van con <em>être</em>.">
+          <div class="ex-head">
+            <span class="ex-num">3</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Complète avec être ou avoir</span></div>
+            <span class="ex-instr">8 trous</span>
+          </div>
+          <div class="ex-body"><div id="ex3-body"></div></div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMulti('ex3')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMulti('ex3')">Réinitialiser</button>
+            <span class="score-chip" id="ex3-score"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Ex 4 ───────────────────────────────── -->
+    <section id="ex-aller-venir" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Exercice 4</div>
+        <h2 class="section-title"><em>Aller</em> ou <em>venir</em> ?</h2>
+
+        <div class="ex-card" data-es="Completá con <em>aller</em> o <em>venir</em> conjugado. La pista está en la palabra que sigue: <b>de / d'</b> indica el lugar de donde se viene (<em>venir de</em>); <b>à / au / à la</b> indica adónde se va (<em>aller à</em>).">
+          <div class="ex-head">
+            <span class="ex-num">4</span>
+            <div class="ex-meta"><span class="ex-stars">★</span><span class="ex-title">Complète avec aller ou venir</span></div>
+            <span class="ex-instr">7 trous</span>
+          </div>
+          <div class="ex-body">
+            <p class="ex-tip">Regarde le petit mot après le trou : <b>de</b> ou <b>à</b> ?</p>
+            <div id="ex4-body"></div>
+          </div>
+          <div class="ex-foot">
+            <button class="btn-check" onclick="checkMulti('ex4')">Vérifier</button>
+            <button class="btn-reset" onclick="resetMulti('ex4')">Réinitialiser</button>
+            <span class="score-chip" id="ex4-score"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Bilan ──────────────────────────────── -->
+    <section id="bilan" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Résultat</div>
+        <h2 class="section-title">Bilan</h2>
+        <p class="section-sub">Corrigez les quatre exercices d'un coup et voyez votre note.</p>
+
+        <div class="bilan-box" data-es="<em>Corriger tout le test</em> corrige los cuatro ejercicios a la vez y suma los puntos: un punto por cada hueco (ejercicios 1, 3 y 4) y por cada respuesta (ejercicio 2). <em>Recommencer</em> borra todo para volver a empezar.">
+          <div class="bilan-actions">
+            <button class="btn-check" onclick="checkAll()">Corriger tout le test</button>
+            <button class="btn-reset" onclick="resetAll()">Recommencer</button>
+          </div>
+          <div class="bilan-score" id="bilanScore"></div>
+          <div class="bilan-detail" id="bilanDetail"></div>
+          <div class="bilan-msg" id="bilanMsg"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════ FOOTER ═══════════════════════════════════════ -->
+  <footer>
+    <p class="colophon">Grammaire A1–A2 · Test 1 — révision des leçons 1 à 8. Audio via Web Speech API / Google TTS. Fuente : 9.Test1.pdf.</p>
+    <a href="../index.html" class="back-link">Portada del curso</a>
+  </footer>
+
+  <div class="audio-status" id="audioStatus"></div>
+
+  <script src="../shared.js"></script>
+  <script>
+  /* ══════════════════════════════════════════════════════
+     DATOS — inline (sin fetch, funciona con file://)
+     Fuente: 9.Test1.pdf (Test 1, pp. 52-53).
+     Varios huecos: "___" en text, ans[i] = respuestas
+     aceptadas para el hueco i (la primera es la modelo).
+  ══════════════════════════════════════════════════════ */
+  const multiSets = {
+    ex1: { scoreId:'ex1-score', groups:[
+      { bodyId:'ex1a-body', items:[
+        { ltr:'1', text:'Dimitri vient ___ Grèce. Il va ___ école à Athènes.',                    ans:[['de'], ["à l'"]] },
+        { ltr:'2', text:'Dans ___ cartable ___ Dimitri il y a ___ trousse, ___ livres et ___ cahiers.', ans:[['le'], ['de'], ['une'], ['des'], ['des']] },
+        { ltr:'3', text:'Dimitri aime aller ___ piscine et ___ stade.',                            ans:[['à la'], ['au']] },
+        { ltr:'4', text:'Il aime ___ chocolat et ___ fruits.',                                     ans:[['le'], ['les']] },
+        { ltr:'5', text:'Il va ___ Claudio. Claudio vient ___ Italie.',                            ans:[['chez'], ["d'"]] },
+        { ltr:'6', text:'Claudio va ___ école avec Dimitri.',                                      ans:[["à l'"]] },
+        { ltr:'7', text:'Claudio a deux chiens et ___ chat.',                                      ans:[['un']] },
+        { ltr:'8', text:'Claudio va ___ le boulanger.',                                            ans:[['chez']] },
+        { ltr:'9', text:'Il aime ___ gâteaux !',                                                   ans:[['les']] }
+      ]},
+      { bodyId:'ex1b-body', items:[
+        { ltr:'10', text:'Voici Anna. Anna vient ___ Paris. Paris est ___ ville en France.',       ans:[['de'], ['une']] },
+        { ltr:'11', text:"Anna va ___ marché avec son papa. ___ papa ___ Anna c'est Antoine.",     ans:[['au'], ['Le'], ["d'"]] },
+        { ltr:'12', text:'Antoine et Anna vont ___ Mamie.',                                        ans:[['chez']] },
+        { ltr:'13', text:"Mamie a ___ oiseau. ___ oiseau ___ mamie s'appelle Cui-cui.",            ans:[['un'], ["L'"], ['de']] },
+        { ltr:'14', text:"Mamie n'a pas ___ chat ni ___ chien.",                                   ans:[['de'], ['de']] }
+      ]}
+    ]},
+    ex3: { scoreId:'ex3-score', groups:[
+      { bodyId:'ex3-body', items:[
+        { ltr:'a', text:"Je ___ fatigué et j'___ froid.",                                           ans:[['suis'], ['ai']] },
+        { ltr:'b', text:'Nous ___ Alberto et Elena Martino et nous ___ deux chiens et trois poules.', ans:[['sommes'], ['avons']] },
+        { ltr:'c', text:'Vous ___ faim ou vous ___ soif ?',                                         ans:[['avez'], ['avez']] },
+        { ltr:'d', text:'Elles ___ grecques et elles ___ 8 ans.',                                   ans:[['sont'], ['ont']] }
+      ]}
+    ]},
+    // venir à / aller de: «Tu viens à la plage ?» también es francés
+    // correcto, así que se acepta; la respuesta modelo sigue la pista
+    // del libro (à → aller, de → venir).
+    ex4: { scoreId:'ex4-score', groups:[
+      { bodyId:'ex4-body', items:[
+        { ltr:'a', text:"Je ___ d'Athènes et je ___ à Patras.", ans:[['viens'], ['vais']] },
+        { ltr:'b', text:'Tu ___ à la plage.',                   ans:[['vas', 'viens']] },
+        { ltr:'c', text:"Ils ___ de l'école.",                  ans:[['viennent']] },
+        { ltr:'d', text:'Elles ___ au stade.',                  ans:[['vont', 'viennent']] },
+        { ltr:'e', text:'Nous ___ à Paris.',                    ans:[['allons', 'venons']] },
+        { ltr:'f', text:'Vous ___ de Pologne ?',                ans:[['venez']] }
+      ]}
+    ]}
+  };
+
+  /* ══════════════════════════════════════════════════════
+     FRASE LIBRE — ej. 2
+     sol = respuesta modelo · alt = otras aceptadas
+     fixed = palabra ya escrita delante del campo
+  ══════════════════════════════════════════════════════ */
+  const sentSets = {
+    ex2: {
+      bodyId:'ex2-body', scoreId:'ex2-score',
+      items:[
+        { ltr:'a', q:'Tu as un chat ? <span class="clue"><span class="emo">🐈 ❌</span></span>', fixed:'Non,',
+          sol:"Non, je n'ai pas de chat." },
+        { ltr:'b', q:'Ali vient de Berlin ? <span class="clue"><span class="emo">🇩🇪 ❌</span></span>', fixed:'Non,',
+          sol:'Non, il ne vient pas de Berlin.', alt:['Non, Ali ne vient pas de Berlin.'] },
+        { ltr:'c', q:'Vous avez une pomme et une poire ? <span class="clue"><span class="emo">🍎 🍐 ❌</span></span>', fixed:'Non,',
+          sol:"Non, nous n'avons pas de pomme ni de poire.",
+          alt:["Non, nous n'avons pas de pomme et pas de poire.",
+               "Non, nous n'avons ni pomme ni poire.",
+               "Non, je n'ai pas de pomme ni de poire.",
+               "Non, je n'ai pas de pomme et pas de poire.",
+               "Non, je n'ai ni pomme ni poire."] },
+        { ltr:'d', q:'Tu es belge ? <span class="clue"><span class="emo">🇧🇪 ❌</span></span>', fixed:'Non,',
+          sol:'Non, je ne suis pas belge.' }
+      ]
+    }
+  };
+
+  /* ══════════════════════════════════════════════════════
+     GENÉRICOS
+  ══════════════════════════════════════════════════════ */
+  function audioBtn(text) {
+    const btn = document.createElement('button');
+    btn.className = 'mini-audio';
+    btn.textContent = '▶';
+    btn.title = 'Écouter';
+    btn.addEventListener('click', () => speak(typeof text === 'function' ? text() : text, btn));
+    return btn;
+  }
+
+  // Celdas de tabla con audio: data-say o, si no hay, el texto visible
+  function setupSpeakCells() {
+    document.querySelectorAll('td.spk').forEach(td => {
+      td.title = 'Écouter';
+      td.addEventListener('click', () => speak(td.dataset.say || td.textContent.trim(), td));
+    });
+  }
+
+  // Marcas diacríticas combinantes (U+0300–U+036F), tras normalize('NFD')
+  const RX_DIACRITICS = new RegExp('[̀-ͯ]', 'g');
+
+  function normSent(s) {
+    return (s || '')
+      .toLowerCase()
+      .replace(/[’ʼ´`]/g, "'")
+      .replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+      .normalize('NFD').replace(RX_DIACRITICS, '')
+      .replace(/[.,;:!?"«»]/g, ' ')
+      .replace(/-/g, ' ')
+      .replace(/\s*'\s*/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  // Con o sin apóstrofo, con o sin acento
+  function matchAns(val, ans) {
+    const v = normSent(val), a = normSent(ans);
+    return v === a || v.replace(/'/g, '') === a.replace(/'/g, '');
+  }
+
+  /* ── Varios huecos por frase (ej. 1, 3, 4) ── */
+  function buildMulti(id) {
+    multiSets[id].groups.forEach(group => {
+      const body = document.getElementById(group.bodyId);
+      body.innerHTML = '';
+      group.items.forEach(item => {
+        const row = document.createElement('div');
+        row.className = 'fm-item';
+        const parts = item.text.split('___');
+        let html = '<span class="fi-letter">' + item.ltr + '.</span> ';
+        parts.forEach((p, i) => {
+          html += escapeHtml(p);
+          if (i < parts.length - 1) {
+            html += '<input type="text" class="fi-input" data-ltr="' + item.ltr + '" data-i="' + i + '" autocomplete="off" spellcheck="false" size="5">';
+          }
+        });
+        // solución completa (se muestra si hay error); "l' école" → "l'école"
+        let k = 0;
+        const solved = item.text.replace(/___/g, () => item.ans[k++][0]).replace(/' /g, "'");
+        html += '<div class="fm-sol" id="' + id + '-sol-' + item.ltr + '">→ ' + escapeHtml(solved) + '</div>';
+        row.innerHTML = html;
+        body.appendChild(row);
+      });
+    });
+  }
+
+  function checkMulti(id) {
+    const set = multiSets[id];
+    let correct = 0, total = 0;
+    set.groups.forEach(group => {
+      group.items.forEach(item => {
+        let allOk = true;
+        item.ans.forEach((accepted, i) => {
+          total++;
+          const inp = document.querySelector('#' + group.bodyId + ' [data-ltr="' + item.ltr + '"][data-i="' + i + '"]');
+          inp.classList.remove('ok','err');
+          if (inp.value.trim() && accepted.some(a => matchAns(inp.value, a))) { inp.classList.add('ok'); correct++; }
+          else { inp.classList.add('err'); allOk = false; }
+        });
+        document.getElementById(id + '-sol-' + item.ltr).classList.toggle('show', !allOk);
+      });
+    });
+    setChip(set.scoreId, correct, total);
+    return [correct, total];
+  }
+
+  function resetMulti(id) {
+    buildMulti(id);
+    clearChip(multiSets[id].scoreId);
+  }
+
+  /* ── Frase libre (ej. 2) ── */
+  function buildSent(id) {
+    const set  = sentSets[id];
+    const body = document.getElementById(set.bodyId);
+    body.innerHTML = '';
+    set.items.forEach(item => {
+      const k = item.ltr;
+      const block = document.createElement('div');
+      block.className = 'sent-item';
+      block.innerHTML =
+        '<div class="sent-q"><span class="fi-letter">' + item.ltr + '.</span>' + item.q + '</div>' +
+        '<div class="sent-row">' +
+          '<span class="sent-arrow">→</span>' +
+          (item.fixed ? '<span class="sent-fixed">' + escapeHtml(item.fixed) + '</span>' : '') +
+          '<input type="text" class="sent-inp" data-k="' + k + '" autocomplete="off" spellcheck="false">' +
+        '</div>' +
+        '<div class="sent-sol" id="' + id + '-sol-' + k + '">' +
+          '<span class="sol-label">Réponse</span>' +
+          '<span class="sol-text"></span>' +
+        '</div>';
+      body.appendChild(block);
+      const solBox = block.querySelector('.sent-sol');
+      solBox.querySelector('.sol-text').textContent = item.sol;
+      solBox.appendChild(audioBtn(item.sol));
+    });
+  }
+
+  function checkSent(id) {
+    const set = sentSets[id];
+    let correct = 0;
+    set.items.forEach(item => {
+      const k   = item.ltr;
+      const inp = document.querySelector('#' + set.bodyId + ' .sent-inp[data-k="' + k + '"]');
+      const sol = document.getElementById(id + '-sol-' + k);
+      let val = normSent(inp.value);
+      // si el alumno volvió a escribir "Non", no se duplica
+      if (item.fixed) {
+        const f = normSent(item.fixed);
+        if (val !== f && val.indexOf(f + ' ') !== 0) val = f + ' ' + val;
+      }
+      const accepted = [item.sol].concat(item.alt || []).map(normSent);
+      inp.classList.remove('ok','err');
+      sol.classList.remove('show');
+      if (normSent(inp.value) && accepted.indexOf(val) !== -1) { inp.classList.add('ok'); correct++; }
+      else { inp.classList.add('err'); sol.classList.add('show'); }
+    });
+    setChip(set.scoreId, correct, set.items.length);
+    return [correct, set.items.length];
+  }
+
+  function resetSent(id) {
+    buildSent(id);
+    clearChip(sentSets[id].scoreId);
+  }
+
+  /* ── Marcador ── */
+  function setChip(chipId, correct, total) {
+    const chip = document.getElementById(chipId);
+    chip.textContent = correct + '/' + total;
+    chip.className = 'score-chip ' + (correct === total ? 'good' : 'bad');
+  }
+  function clearChip(chipId) {
+    const chip = document.getElementById(chipId);
+    chip.textContent = ''; chip.className = 'score-chip';
+  }
+
+  /* ══════════════════════════════════════════════════════
+     BILAN — corrige los 4 ejercicios y suma
+  ══════════════════════════════════════════════════════ */
+  function checkAll() {
+    const parts = [
+      ['Ex. 1', checkMulti('ex1')],
+      ['Ex. 2', checkSent('ex2')],
+      ['Ex. 3', checkMulti('ex3')],
+      ['Ex. 4', checkMulti('ex4')]
+    ];
+    const ok  = parts.reduce((s, p) => s + p[1][0], 0);
+    const tot = parts.reduce((s, p) => s + p[1][1], 0);
+    const pct = ok / tot;
+    const score = document.getElementById('bilanScore');
+    score.innerHTML = ok + ' <small>/ ' + tot + '</small>';
+    score.classList.add('show');
+    document.getElementById('bilanDetail').textContent =
+      parts.map(p => p[0] + ' : ' + p[1][0] + '/' + p[1][1]).join(' · ');
+    document.getElementById('bilanMsg').textContent =
+      pct === 1  ? 'Parfait ! Bravo, tu es prêt(e) pour la suite. 🎉' :
+      pct >= .8  ? 'Très bien ! Regarde les corrections en vert pour les petites erreurs.' :
+      pct >= .5  ? 'Pas mal ! Relis les leçons du tableau « Révision » et recommence.' :
+                   'Courage ! Revois les leçons 1 à 8 avec le tableau « Révision », puis recommence.';
+  }
+
+  function resetAll() {
+    resetMulti('ex1'); resetSent('ex2'); resetMulti('ex3'); resetMulti('ex4');
+    document.getElementById('bilanScore').classList.remove('show');
+    document.getElementById('bilanDetail').textContent = '';
+    document.getElementById('bilanMsg').textContent = '';
+  }
+
+  /* ══════════════════════════════════════════════════════
+     AYUDA EN ESPAÑOL — glosas a demanda
+     Cada elemento con data-es recibe un botón "ES" que
+     despliega la explicación en español DEBAJO del texto
+     francés (nunca encima: primero se intenta en francés).
+     Se usa clic, no hover, para que funcione en celular.
+  ══════════════════════════════════════════════════════ */
+  const GLOSSES = [];
+
+  function setupGlosses() {
+    document.querySelectorAll('[data-es]').forEach(el => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'es-btn';
+      btn.textContent = 'ES';
+      btn.title = 'Ver la explicación en español';
+      btn.setAttribute('aria-expanded', 'false');
+
+      const gloss = document.createElement('div');
+      gloss.className = 'es-gloss';
+      gloss.innerHTML = '<span class="es-tag">🇪🇸 En español</span>' + el.getAttribute('data-es');
+
+      if (el.classList.contains('ex-card')) {
+        const head = el.querySelector('.ex-head');
+        head.appendChild(btn);
+        gloss.classList.add('in-card');
+        head.insertAdjacentElement('afterend', gloss);
+      } else {
+        const row = document.createElement('div');
+        row.className = 'es-row';
+        row.appendChild(btn);
+        el.insertAdjacentElement('afterend', row);
+        row.insertAdjacentElement('afterend', gloss);
+      }
+
+      btn.addEventListener('click', () => toggleGloss(btn, gloss));
+      GLOSSES.push({ btn, gloss });
+    });
+
+    const master = document.getElementById('esToggle');
+    master.addEventListener('click', () => {
+      const turnOn = GLOSSES.some(g => !g.gloss.classList.contains('show'));
+      GLOSSES.forEach(g => setGloss(g.btn, g.gloss, turnOn));
+      syncMaster();
+    });
+  }
+
+  function setGloss(btn, gloss, show) {
+    gloss.classList.toggle('show', show);
+    btn.classList.toggle('on', show);
+    btn.setAttribute('aria-expanded', String(show));
+  }
+
+  function toggleGloss(btn, gloss) {
+    setGloss(btn, gloss, !gloss.classList.contains('show'));
+    syncMaster();
+  }
+
+  function syncMaster() {
+    const shown = GLOSSES.filter(g => g.gloss.classList.contains('show')).length;
+    document.getElementById('esToggle').classList.toggle('on', shown === GLOSSES.length && shown > 0);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     SCROLL SPY
+  ══════════════════════════════════════════════════════ */
+  function setupScrollSpy() {
+    const links = document.querySelectorAll('.nav-links a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    sections.forEach(s => obs.observe(s));
+  }
+
+  /* ══════════════════════════════════════════════════════
+     INIT
+  ══════════════════════════════════════════════════════ */
+  setupSpeakCells();
+  buildMulti('ex1');
+  buildSent('ex2');
+  buildMulti('ex3');
+  buildMulti('ex4');
+  setupGlosses();
+  setupScrollSpy();
+  </script>
+  <!-- Analytics: reemplazá gustavomoreirauy con el código de tu cuenta en goatcounter.com -->
+  <script data-goatcounter="https://gustavomoreirauy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
+</body>
+</html>
