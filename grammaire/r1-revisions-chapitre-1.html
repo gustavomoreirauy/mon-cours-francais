@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Révisions du chapitre 1 (A1) : être, avoir, aller, venir et les verbes en -er au présent, s'appeler, pronoms toniques, tu ou vous, on ou nous, l'apostrophe, articles et négation, féminin des nationalités, pays, aller à et venir de. Vocabulaire par thèmes avec audio.">
+  <title>Révisions · chapitre 1 · Grammaire A1-A2 | Français</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared.css">
+  <style>
+    :root { --page-accent: var(--gold); }
+
+    body {
+      background-image:
+        radial-gradient(circle at 15% 8%,  rgba(202,138,4,.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 65%, rgba(5,150,105,.05) 0%, transparent 45%),
+        radial-gradient(circle at 50% 100%,rgba(234,88,12,.04) 0%, transparent 45%);
+    }
+
+    /* ── Layout ──────────────────────────────── */
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ── Hero ────────────────────────────────── */
+    header.hero {
+      padding: 4.5rem 2rem 3rem;
+      max-width: 860px;
+      margin: 0 auto;
+      border-bottom: 1px solid var(--rule);
+    }
+    .breadcrumb {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .breadcrumb span { color: var(--page-accent); font-weight: 700; }
+    .lesson-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      background: var(--page-accent);
+      color: #fff;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    h1.title {
+      font-family: var(--serif-display);
+      font-weight: 800;
+      font-size: clamp(2.6rem, 7.5vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 1.1rem;
+      font-variation-settings: "opsz" 144;
+    }
+    h1.title em { font-style: normal; color: var(--page-accent); }
+
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1rem; }
+    .pill {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: 2px;
+      border: 1.5px solid;
+    }
+    .pill-level { border-color: var(--gold); color: var(--gold); }
+    .pill-ne    { border-color: var(--primary); color: var(--primary); }
+    .pill-eli   { border-color: var(--secondary); color: var(--secondary); }
+    .pill-de    { border-color: var(--tertiary); color: var(--tertiary); }
+
+    /* ── Sticky Nav ──────────────────────────── */
+    nav.sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250,246,236,.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.8rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .nav-back {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--ink-faint);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--page-accent); }
+    .nav-brand {
+      font-family: var(--serif-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+      font-variation-settings: "opsz" 36;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      list-style: none;
+      flex: 1;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links li a {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--ink-faint);
+      text-decoration: none;
+      padding: 0.3rem 0.7rem;
+      border-radius: 2px;
+      white-space: nowrap;
+      transition: all .15s;
+    }
+    .nav-links li a:hover,
+    .nav-links li a.active { color: var(--page-accent); background: rgba(202,138,4,.1); }
+
+    /* ── Intro ES ────────────────────────────── */
+    .intro-es-wrap { max-width: 860px; margin: 0 auto; padding: 2rem 2rem 0; }
+    .intro-es {
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--ink-faint);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+    }
+    .intro-es-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 0.4rem;
+    }
+    .intro-es-body {
+      font-family: var(--serif-body);
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin: 0;
+    }
+    .intro-es-body strong { color: var(--ink); font-weight: 600; }
+    .intro-es-body em { color: var(--page-accent); font-style: italic; }
+
+    /* ── Section headings ────────────────────── */
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--page-accent);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+    .section-kicker::before { content: ""; width: 28px; height: 2px; background: var(--page-accent); }
+    h2.section-title {
+      font-family: var(--serif-display);
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 700;
+      font-variation-settings: "opsz" 36;
+      color: var(--ink);
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.02em;
+    }
+    .section-sub {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      color: var(--ink-faint);
+      margin-bottom: 1.25rem;
+    }
+    .lesson-section { padding: 3rem 0 1rem; border-top: 1px solid var(--rule-soft); }
+    .lesson-section:first-child { border-top: none; }
+
+    /* ── Formula strip ───────────────────────── */
+    .formula {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 1.15rem 1rem;
+      margin: 0.5rem 0 1.25rem;
+    }
+    .f-tok {
+      font-family: var(--serif-display);
+      font-variation-settings: "opsz" 36;
+      font-size: clamp(1.15rem, 3.6vw, 1.65rem);
+      font-weight: 700;
+      padding: 0.28rem 0.85rem;
+      border-radius: 4px;
+      letter-spacing: -0.01em;
+    }
+    .f-neg  { background: rgba(202,138,4,.14); color: var(--gold); border: 1.5px solid rgba(202,138,4,.45); }
+    .f-verb { background: var(--bg-deep); color: var(--ink); border: 1.5px solid var(--rule); }
+    .f-plus { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+
+    /* ── Article table ───────────────────────── */
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .art-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0 1.25rem;
+      font-family: var(--serif-body);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .art-table th, .art-table td {
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+      border: 1px solid var(--rule-soft);
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+    .art-table td.wrap-cell { white-space: normal; }
+    .art-table thead th, .art-table tbody th {
+      font-family: var(--mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      background: var(--bg-deep);
+    }
+    .art-table td b { color: var(--page-accent); }
+    .art-table td.spk { cursor: pointer; transition: background .15s; }
+    .art-table td.spk:hover { background: rgba(202,138,4,.08); }
+    .art-table td.aff { color: var(--ink-faint); }
+
+    /* ── Rule box ────────────────────────────── */
+    .rule-box {
+      background: rgba(202,138,4,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.9rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+    .rule-box b { color: var(--ink); }
+    .rule-box em { color: var(--page-accent); font-style: italic; font-weight: 600; }
+    .rule-box .rb-ex { display: block; margin-top: 0.3rem; }
+    .rule-box del { color: var(--ink-faint); }
+
+    .attn-box {
+      background: rgba(234,88,12,.06);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--secondary);
+      border-radius: 3px;
+      padding: 0.85rem 1.1rem;
+      margin: 1rem 0;
+      font-family: var(--serif-body);
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .attn-box .attn-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: 0.35rem;
+    }
+    .attn-box b { color: var(--ink); }
+    .attn-box em { color: var(--secondary); font-style: italic; font-weight: 600; }
+    .attn-box .rb-ex { display: block; margin-top: 0.3rem; }
+
+    /* ── Speech card (Nina) ──────────────────── */
+    .speech {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 0.95rem 1.15rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .speech-head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.55rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    .speech-name {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      flex: 1;
+    }
+    .speech-body {
+      font-family: var(--serif-body);
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+    .speech-body b { color: var(--page-accent); }
+
+    /* ── Transform pairs ─────────────────────── */
+    .tr-pair {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.55rem 0.7rem;
+      margin: 0.4rem 0;
+      flex-wrap: wrap;
+    }
+    .tr-a { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); }
+    .tr-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); }
+    .tr-b { font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); flex: 1; min-width: 12rem; }
+    .tr-b b { color: var(--page-accent); }
+    .tr-b u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Example phrases (with audio) ────────── */
+    .ex-phrase {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.7rem;
+      margin: 0.4rem 0;
+    }
+    .ex-phrase .exp-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .ex-phrase .exp-text b { color: var(--page-accent); }
+    .mini-audio {
+      flex-shrink: 0;
+      width: 1.7rem;
+      height: 1.7rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      background: var(--bg-deep);
+      color: var(--page-accent);
+      font-size: 0.66rem;
+      cursor: pointer;
+      transition: all .12s;
+    }
+    .mini-audio:hover { background: var(--page-accent); color: #fff; border-color: var(--page-accent); }
+
+    /* ── Vocabulary grid ─────────────────────── */
+    .voc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.5rem;
+    }
+    .voc-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--page-accent);
+      border-radius: 3px;
+      padding: 0.5rem 0.65rem;
+    }
+    .voc-text { flex: 1; font-family: var(--serif-body); font-size: 0.96rem; color: var(--ink); }
+    .voc-text .art-m { color: var(--primary); font-weight: 600; }
+    .voc-text .art-f { color: var(--accent); font-weight: 600; }
+    .voc-text .art-p { color: var(--tertiary); font-weight: 600; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--mono); font-size: 0.62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.8rem; }
+    .legend b { font-weight: 700; }
+    .legend .l-m b { color: var(--primary); }
+    .legend .l-f b { color: var(--accent); }
+    .legend .l-p b { color: var(--tertiary); }
+
+    /* ── Exercises ───────────────────────────── */
+    .ex-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 5px; margin: 1.25rem 0; overflow: hidden; }
+    .ex-head { display: flex; align-items: center; gap: 0.9rem; padding: 0.85rem 1.1rem; background: var(--bg-deep); border-bottom: 1px solid var(--rule); }
+    .ex-num { font-family: var(--serif-display); font-size: 1.8rem; font-weight: 800; line-height: 1; color: var(--page-accent); font-variation-settings: "opsz" 9; min-width: 2rem; }
+    .ex-meta { display: flex; flex-direction: column; gap: 0.1rem; }
+    .ex-stars { font-size: 0.72rem; color: var(--gold); letter-spacing: .05em; }
+    .ex-title { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+    .ex-instr { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); font-style: italic; margin-left: auto; }
+    @media (max-width: 560px) { .ex-instr { display: none; } }
+    .ex-body { padding: 1.1rem 1.25rem; }
+    .ex-foot { display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1.25rem; border-top: 1px solid var(--rule-soft); background: var(--bg); }
+    .ex-example {
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      color: var(--ink-faint);
+      background: var(--bg);
+      border: 1px dashed var(--rule);
+      border-radius: 3px;
+      padding: 0.45rem 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+    .ex-example b { color: var(--page-accent); font-weight: 600; }
+
+    .btn-check { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.95rem; border: none; border-radius: 3px; background: var(--page-accent); color: #fff; cursor: pointer; transition: all .2s; }
+    .btn-check:hover { filter: brightness(.88); }
+    .btn-reset { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.42rem 0.8rem; border: 1.5px solid var(--rule); border-radius: 3px; background: transparent; color: var(--ink-faint); cursor: pointer; transition: all .2s; }
+    .btn-reset:hover { border-color: var(--ink-soft); color: var(--ink-soft); }
+    .score-chip { font-family: var(--mono); font-size: 0.74rem; font-weight: 700; padding: 0.18rem 0.55rem; border-radius: 2px; background: var(--bg-deep); color: var(--ink-faint); margin-left: auto; min-width: 2.5rem; text-align: center; transition: all .3s; }
+    .score-chip.good { background: rgba(5,150,105,.14); color: var(--tertiary); }
+    .score-chip.bad  { background: rgba(234,88,12,.13);  color: var(--secondary); }
+
+    /* ── Ayuda en español (glosas a demanda) ── */
+    .es-btn {
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      line-height: 1;
+      padding: 0.24rem 0.42rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 2px;
+      background: var(--paper);
+      color: var(--ink-faint);
+      cursor: pointer;
+      transition: all .15s;
+      flex-shrink: 0;
+    }
+    .es-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .es-btn.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .es-row { display: flex; justify-content: flex-end; margin: -0.55rem 0 0.55rem; }
+    .ex-head .es-btn { margin-left: 0.6rem; }
+    .nav-es { margin-left: auto; }
+
+    .es-gloss {
+      display: none;
+      background: var(--bg-deep);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--primary);
+      border-radius: 3px;
+      padding: 0.7rem 0.95rem;
+      margin: 0 0 1rem;
+      font-family: var(--serif-body);
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+    .es-gloss.show { display: block; animation: fadeUp .18s ease-out; }
+    .es-gloss b  { color: var(--ink); font-weight: 600; }
+    .es-gloss em { color: var(--primary); font-weight: 600; }
+    .es-gloss .es-tag {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.3rem;
+    }
+    /* dentro de una tarjeta de ejercicio: a ras, sin margen exterior */
+    .es-gloss.in-card { margin: 0; border-radius: 0; border-top: none; border-right: none; }
+
+    /* Fill-in (short blanks) */
+    .fi-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.6; }
+    .fi-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .fi-input { border: none; border-bottom: 2px solid var(--rule); background: transparent; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); padding: 0.05rem 0.25rem; min-width: 4rem; outline: none; transition: border-color .2s; text-align: center; }
+    .fi-input:focus { border-bottom-color: var(--page-accent); }
+    .fi-input.ok    { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .fi-input.err   { border-bottom-color: var(--secondary); color: var(--secondary); }
+
+    /* Word order */
+    .wo-block { margin: 1.1rem 0; }
+    .wo-letter { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); margin-bottom: 0.35rem; }
+    .wo-stage {
+      min-height: 2.4rem;
+      background: var(--bg);
+      border: 2px dashed var(--rule);
+      border-radius: 4px;
+      padding: 0.35rem 0.55rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      transition: border-color .2s, background .2s;
+    }
+    .wo-stage.has-items { border-style: solid; border-color: rgba(202,138,4,.4); }
+    .wo-stage.ok-s  { border-color: var(--tertiary); background: rgba(5,150,105,.05); }
+    .wo-stage.err-s { border-color: var(--secondary); background: rgba(234,88,12,.05); }
+    .wo-pool { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .wo-token {
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      padding: 0.22rem 0.6rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 3px;
+      background: var(--paper);
+      cursor: pointer;
+      transition: all .15s;
+      color: var(--ink);
+      user-select: none;
+    }
+    .wo-pool .wo-token:hover { border-color: var(--page-accent); background: rgba(202,138,4,.08); }
+    .wo-pool .wo-token.used  { opacity: .28; pointer-events: none; }
+    .wo-stage .wo-token { border-color: var(--page-accent); background: rgba(202,138,4,.1); cursor: pointer; }
+    .wo-stage .wo-token:hover { border-color: var(--secondary); background: rgba(234,88,12,.08); }
+
+    /* Sentence writing */
+    .sent-item { margin: 0.85rem 0; padding-bottom: 0.8rem; border-bottom: 1px dashed var(--rule-soft); }
+    .sent-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .sent-q { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 1.55; }
+    .sent-q .fi-letter { margin-right: 0.35rem; }
+    .sent-q del { color: var(--ink-faint); text-decoration-color: var(--secondary); }
+    .sent-q .hearts { color: var(--accent); letter-spacing: 0.08em; }
+    .sent-q .hearts.no { color: var(--ink-faint); text-decoration: line-through; text-decoration-color: var(--secondary); }
+    .sent-row { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.4rem; padding-left: 1.45rem; }
+    .sent-arrow { font-family: var(--mono); font-weight: 700; color: var(--page-accent); flex-shrink: 0; }
+    .sent-fixed { font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink-soft); flex-shrink: 0; }
+    .sent-inp {
+      flex: 1;
+      min-width: 6rem;
+      border: none;
+      border-bottom: 2px solid var(--rule);
+      background: transparent;
+      font-family: var(--serif-body);
+      font-size: 0.97rem;
+      color: var(--ink);
+      padding: 0.12rem 0.3rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .sent-inp:focus { border-bottom-color: var(--page-accent); }
+    .sent-inp.ok  { border-bottom-color: var(--tertiary); color: var(--tertiary); }
+    .sent-inp.err { border-bottom-color: var(--secondary); color: var(--secondary); }
+    .sent-sol {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+      padding-left: 1.45rem;
+      font-family: var(--serif-body);
+      font-size: 0.89rem;
+      color: var(--tertiary);
+    }
+    .sent-sol.show { display: flex; }
+    .sent-sol .sol-label { font-family: var(--mono); font-size: 0.58rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); flex-shrink: 0; align-self: flex-start; padding-top: 0.22rem; }
+    .sent-sol .sol-text { flex: 1; }
+    .sent-sol .mini-audio { color: var(--tertiary); align-self: flex-start; }
+    .sent-sol .mini-audio:hover { background: var(--tertiary); border-color: var(--tertiary); color: #fff; }
+
+    .ex-tip { font-family: var(--serif-body); font-size: 0.85rem; color: var(--ink-faint); font-style: italic; margin-bottom: 0.9rem; }
+
+    /* ── Footer ──────────────────────────────── */
+    footer { margin-top: 5rem; border-top: 1px solid var(--rule); padding: 2.5rem 2rem; max-width: 860px; margin-left: auto; margin-right: auto; }
+    footer .colophon { font-family: var(--serif-body); font-size: 0.88rem; color: var(--ink-faint); line-height: 1.6; font-style: italic; }
+
+    @media (max-width: 640px) {
+      header.hero { padding: 3rem 1.25rem 2rem; }
+      .wrap { padding: 0 1.25rem; }
+      .nav-inner { padding: 0.8rem 1.25rem; }
+      .intro-es-wrap { padding: 2rem 1.25rem 0; }
+      .voc-grid { grid-template-columns: 1fr 1fr; }
+      .ex-body { padding: 1rem 0.9rem; }
+      .ex-foot { padding: 0.65rem 0.9rem; }
+      .sent-row, .sent-sol { padding-left: 0; }
+    }
+    @media (max-width: 560px) {
+      /* .ex-instr se oculta: el botón ES toma su lugar a la derecha */
+      .ex-head .es-btn { margin-left: auto; }
+    }
+
+    /* ══ Leçon 8 — estilos propios ═══════════════ */
+    .f-eq { font-family: var(--mono); font-size: 1rem; color: var(--ink-faint); font-weight: 700; }
+    .f-res { background: rgba(5,150,105,.12); color: var(--tertiary); border: 1.5px solid rgba(5,150,105,.4); }
+    .formula.tight { margin: 0.4rem 0; padding: 0.7rem 1rem; }
+    .formula-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0.5rem 0 1.25rem; }
+    .formula-grid .formula { margin: 0; }
+    @media (max-width: 640px) { .formula-grid { grid-template-columns: 1fr; } }
+
+    .art-table td.spk em { color: var(--ink-faint); font-style: italic; }
+
+    /* Pays : 4 columnas (du / de / d' / des) */
+    .pays-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1rem; }
+    .pays-col { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+    .pays-head { font-family: var(--mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); background: var(--bg-deep); padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--rule); }
+    .pays-head b { color: var(--page-accent); font-size: 0.8rem; letter-spacing: 0.04em; text-transform: none; }
+    .pays-row { display: flex; align-items: center; gap: 0.5rem; padding: 0.38rem 0.75rem; border-bottom: 1px solid var(--rule-soft); font-family: var(--serif-body); font-size: 0.93rem; color: var(--ink); }
+    .pays-row:last-child { border-bottom: none; }
+    .pays-row span { flex: 1; }
+    .pays-row b { color: var(--page-accent); }
+
+    /* Opción múltiple (ej. 1, 5) */
+    .mc-item { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin: 0.7rem 0; font-family: var(--serif-body); font-size: 0.97rem; }
+    .mc-prefix { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; color: var(--ink-faint); min-width: 1.1rem; }
+    .mc-text { color: var(--ink-soft); }
+    .mc-opts { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .mc-btn { font-family: var(--serif-body); font-size: 0.93rem; font-weight: 600; font-style: italic; padding: 0.25rem 0.7rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--bg-deep); color: var(--ink); cursor: pointer; transition: all .15s; }
+    .mc-btn:hover { border-color: var(--page-accent); background: var(--paper); }
+    .mc-btn.selected { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .mc-btn.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .mc-btn.err { border-color: var(--secondary); background: rgba(234,88,12,.1); color: var(--secondary); text-decoration: line-through; cursor: default; }
+    .mc-btn:disabled { cursor: default; }
+    .mc-btn:disabled:hover { background: inherit; }
+
+    /* Relier (ej. 3, 6) */
+    .match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: start; }
+    @media (max-width: 540px) { .match-wrap { grid-template-columns: 1fr; } }
+    .match-col { display: flex; flex-direction: column; gap: 0.45rem; }
+    .match-item { font-family: var(--serif-body); font-size: 0.95rem; padding: 0.5rem 0.85rem; border: 2px solid var(--rule); border-radius: 3px; background: var(--paper); cursor: pointer; transition: all .15s; color: var(--ink); line-height: 1.4; user-select: none; }
+    .match-item:hover:not([data-locked]) { border-color: var(--page-accent); }
+    .match-item.sel { border-color: var(--page-accent); background: rgba(202,138,4,.1); }
+    .match-item.ok  { border-color: var(--tertiary); background: rgba(5,150,105,.1); color: var(--tertiary); cursor: default; }
+    .match-item.err { border-color: var(--secondary); background: rgba(234,88,12,.1); }
+
+    /* Pistas del laberinto (ej. 4) */
+    .clue { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--serif-body); color: var(--ink-faint); margin-left: 0.35rem; }
+    .clue .emo { font-size: 1.15rem; }
+
+    /* Rellenar con varios huecos (ej. 8) */
+    .fm-item { margin: 0.8rem 0; font-family: var(--serif-body); font-size: 0.97rem; color: var(--ink); line-height: 2; }
+    .fm-item .fi-input { min-width: 2.6rem; }
+    .fm-sol { display: none; font-size: 0.86rem; color: var(--tertiary); padding-left: 1.5rem; line-height: 1.5; }
+    .fm-sol.show { display: block; }
+
+    /* Phonétique (ej. 9, 10) */
+    .ph-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin: 0.55rem 0; }
+    .ph-word { font-family: var(--serif-body); font-size: 0.95rem; color: var(--ink-faint); font-style: italic; min-width: 5rem; }
+    .ph-word.show { color: var(--ink); font-style: normal; font-weight: 600; }
+    .ph-head { display: flex; gap: 0.6rem; margin: 0 0 0.4rem 4.4rem; font-family: var(--mono); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
+    .ph-head u { text-decoration-color: var(--page-accent); text-underline-offset: 2px; }
+
+    /* ── Volver a la portada (abajo) ────────── */
+    footer .back-link { margin-top: 1.1rem; }
+
+    /* ── R1: fichas de repaso ─────────────────── */
+    .sub-title { font-family: var(--serif-display); font-size: 1.25rem; font-weight: 600; color: var(--ink); margin: 2rem 0 0.6rem; display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .sub-title:first-of-type { margin-top: 0.6rem; }
+    .sub-title em { color: var(--page-accent); font-style: italic; }
+    .tag-new { font-family: var(--mono); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tertiary); background: rgba(5,150,105,.12); border-radius: 100px; padding: 0.18rem 0.5rem; }
+    .see-lessons { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .see-lessons a { font-family: var(--mono); font-size: 0.72rem; font-weight: 600; color: var(--page-accent); text-decoration: none; border: 1px solid rgba(202,138,4,.35); border-radius: 3px; padding: 0.15rem 0.5rem; }
+    .see-lessons a:hover { background: rgba(202,138,4,.08); }
+    .art-table td.term { font-family: var(--mono); font-size: 0.78rem; color: var(--ink-faint); }
+    .art-table td u { text-decoration-color: var(--page-accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .two-col .col-head { font-family: var(--mono); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 0.4rem; }
+    .two-col .col-head b { color: var(--page-accent); font-size: 0.85rem; letter-spacing: 0.04em; }
+    @media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } }
+    .elide { font-family: var(--serif-body); font-size: 1rem; color: var(--ink); margin: 0.25rem 0; }
+    .elide del { color: var(--ink-faint); }
+    .elide b { color: var(--page-accent); }
+    /* Vocabulario */
+    .voc-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0 0 1rem; }
+    .voc-count { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-faint); }
+    .voc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.9rem; }
+    .voc-card { border: 1px solid var(--rule); background: var(--bg); }
+    .voc-head { font-family: var(--mono); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); background: var(--bg-deep); padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--rule); }
+    .voc-head .emo { font-size: 0.95rem; margin-right: 0.3rem; }
+    .voc-row { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.75rem; border-bottom: 1px dashed var(--rule); font-family: var(--serif-body); font-size: 0.92rem; }
+    .voc-row:last-child { border-bottom: none; }
+    .voc-fr { color: var(--ink); flex: 1 1 55%; }
+    .voc-es { color: var(--ink-faint); font-style: italic; flex: 1 1 45%; text-align: right; }
+    .voc-grid.quiz .voc-es { color: transparent; background: var(--bg-deep); border-radius: 3px; cursor: pointer; user-select: none; }
+    .voc-grid.quiz .voc-es::before { content: "?"; color: var(--ink-faint); font-style: normal; font-family: var(--mono); font-size: 0.75rem; }
+    .voc-grid.quiz .voc-es.peek { color: var(--ink-faint); background: none; }
+    .voc-grid.quiz .voc-es.peek::before { content: none; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════ HERO ════════════════════════════════════════ -->
+  <header class="hero">
+    <div class="breadcrumb">
+      <span class="lesson-num-badge">R1</span>
+      Grammaire A1–A2 · <span>Révisions</span>
+    </div>
+    <h1 class="title">Révisions · <em>chapitre 1</em></h1>
+    <p class="lede">Tout l'essentiel du chapitre 1 sur une seule page : les <strong>verbes</strong>, les <strong>pronoms</strong>, l'<strong>apostrophe</strong>, les <strong>articles</strong>, le <strong>féminin</strong>, les <strong>prépositions</strong>… et le <strong>vocabulaire</strong> à connaître. À relire avant le test !</p>
+    <div class="hero-pills">
+      <span class="pill pill-level">A1</span>
+      <span class="pill pill-ne">Fiche de révision</span>
+      <span class="pill pill-eli">Grammaire</span>
+      <span class="pill pill-de">Vocabulaire</span>
+    </div>
+  </header>
+
+  <!-- ════ STICKY NAV ═══════════════════════════════════ -->
+  <nav class="sticky-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-back">← Accueil</a>
+      <span class="nav-brand">Révisions</span>
+      <ul class="nav-links">
+        <li><a href="#verbes">Verbes</a></li>
+        <li><a href="#pronoms">Pronoms</a></li>
+        <li><a href="#apostrophe">Apostrophe</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#genre">Féminin &amp; pays</a></li>
+        <li><a href="#prepositions">Prépositions</a></li>
+        <li><a href="#vocabulaire">Vocabulaire</a></li>
+      </ul>
+      <button type="button" class="es-btn nav-es" id="esToggle" title="Mostrar u ocultar todas las ayudas en español">ES</button>
+    </div>
+  </nav>
+
+  <!-- ════ MAIN ═════════════════════════════════════════ -->
+  <main>
+
+    <!-- ── Intro en español ──────────────────── -->
+    <div class="intro-es-wrap">
+      <div class="intro-es">
+        <div class="intro-es-label">🇪🇸 Para empezar</div>
+        <p class="intro-es-body">Esta página es el <strong>resumen de la profesora</strong> del capítulo 1: lo que consideró más importante del año y la base del examen. Sigue el orden de sus diapositivas. Al lado de cada tema hay un link a la lección donde se explica más a fondo; los temas marcados <span class="tag-new">nouveau</span> no tienen lección propia en el sitio, así que leelos con más atención.</p>
+        <p class="intro-es-body" style="margin-top:.55rem;">💡 Tocá cualquier ejemplo de las tablas para escucharlo. Al final está el <strong>vocabulario</strong> por temas: con el botón <em>Cacher l'espagnol</em> podés tapar las traducciones y tomarte examen a vos mismo. Cuando termines, probá el <a href="09-test-1.html">Test 1</a>.</p>
+      </div>
+    </div>
+
+    <!-- ── Verbes ───────────────────────────────── -->
+    <section id="verbes" class="lesson-section" style="border-top:none;">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 1</div>
+        <h2 class="section-title">Les verbes au <em>présent</em></h2>
+        <p class="section-sub">Touchez une forme pour l'écouter.</p>
+
+        <h3 class="sub-title">Être, avoir, aller, venir</h3>
+        <div class="see-lessons"><a href="01-etre.html">Leçon 1 · être</a><a href="02-avoir.html">Leçon 2 · avoir</a><a href="07-au-aux-en-chez.html">Leçon 7 · aller</a><a href="08-venir-de.html">Leçon 8 · venir</a></div>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>Être<br><em>ser / estar</em></th><th>Avoir<br><em>tener</em></th><th>Aller<br><em>ir</em></th><th>Venir<br><em>venir</em></th><th>Terminaison</th></tr></thead>
+            <tbody>
+              <tr><th>Je</th><td class="spk" data-say="je suis">suis</td><td class="spk" data-say="j'ai">(j') ai</td><td class="spk" data-say="je vais">vais</td><td class="spk" data-say="je viens">viens</td><td class="term">-s, -x, voyelle</td></tr>
+              <tr><th>Tu</th><td class="spk" data-say="tu es">es</td><td class="spk" data-say="tu as">as</td><td class="spk" data-say="tu vas">vas</td><td class="spk" data-say="tu viens">viens</td><td class="term">-s, -x</td></tr>
+              <tr><th>Il / Elle / On</th><td class="spk" data-say="il est">est</td><td class="spk" data-say="il a">a</td><td class="spk" data-say="il va">va</td><td class="spk" data-say="il vient">vient</td><td class="term">-t, -d, voyelle</td></tr>
+              <tr><th>Nous</th><td class="spk" data-say="nous sommes">sommes</td><td class="spk" data-say="nous avons">avons</td><td class="spk" data-say="nous allons">allons</td><td class="spk" data-say="nous venons">venons</td><td class="term">-ons, -mes</td></tr>
+              <tr><th>Vous</th><td class="spk" data-say="vous êtes">êtes</td><td class="spk" data-say="vous avez">avez</td><td class="spk" data-say="vous allez">allez</td><td class="spk" data-say="vous venez">venez</td><td class="term">-ez, -tes</td></tr>
+              <tr><th>Ils / Elles</th><td class="spk" data-say="ils sont">sont</td><td class="spk" data-say="ils ont">ont</td><td class="spk" data-say="ils vont">vont</td><td class="spk" data-say="ils viennent">viennent</td><td class="term">-ent, -ont</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="La última columna es el truco de la profesora: las terminaciones se repiten. Con <em>je</em> el verbo termina en <b>-s</b>, <b>-x</b> o vocal; con <em>tu</em>, casi siempre en <b>-s</b>; con <em>il / elle / on</em>, en <b>-t</b>, <b>-d</b> o vocal; <em>nous</em> en <b>-ons</b> (salvo <em>sommes</em>); <em>vous</em> en <b>-ez</b> (salvo <em>êtes</em>); <em>ils / elles</em> en <b>-ent</b> o <b>-ont</b>.">
+          Les terminaisons se répètent : <em>nous</em> → <b>-ons</b> (sauf <em>sommes</em>), <em>vous</em> → <b>-ez</b> (sauf <em>êtes</em>), <em>ils</em> → <b>-ent</b> / <b>-ont</b>.
+        </div>
+
+        <h3 class="sub-title">Les verbes du premier groupe <span class="tag-new">nouveau</span></h3>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>Parl<u>er</u> <em>hablar</em></th><th>Terminaison</th><th>Prononciation</th></tr></thead>
+            <tbody>
+              <tr><th>Je</th><td class="spk" data-say="je parle">parl<b>e</b></td><td class="term">-e</td><td class="term">[parl]</td></tr>
+              <tr><th>Tu</th><td class="spk" data-say="tu parles">parl<b>es</b></td><td class="term">-es</td><td class="term">[parl]</td></tr>
+              <tr><th>Il / Elle / On</th><td class="spk" data-say="il parle">parl<b>e</b></td><td class="term">-e</td><td class="term">[parl]</td></tr>
+              <tr><th>Nous</th><td class="spk" data-say="nous parlons">parl<b>ons</b></td><td class="term">-ons</td><td class="term">[parlɔ̃]</td></tr>
+              <tr><th>Vous</th><td class="spk" data-say="vous parlez">parl<b>ez</b></td><td class="term">-ez</td><td class="term">[parle]</td></tr>
+              <tr><th>Ils / Elles</th><td class="spk" data-say="ils parlent">parl<b>ent</b></td><td class="term">-ent</td><td class="term">[parl]</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="Son los verbos terminados en <b>-er</b> (casi todos los verbos franceses), <b>salvo <em>aller</em></b>, que es irregular. Se saca el <em>-er</em> y se agrega la terminación. Lo bueno: <em>-e</em>, <em>-es</em> y <em>-ent</em> <b>no se pronuncian</b>, así que <em>parle</em>, <em>parles</em> y <em>parlent</em> suenan igual. Solo se oyen <em>-ons</em> y <em>-ez</em>.">
+          Les verbes en <b>-er</b> (sauf <em>aller</em>) : on enlève <em>-er</em> et on ajoute la terminaison.
+          <span class="rb-ex"><em>-e</em>, <em>-es</em>, <em>-ent</em> sont muets : je parle, tu parles, ils parlent → même son !</span>
+          <span class="rb-ex">Aussi : aimer, adorer, détester, habiter, manger, jouer, chanter, danser…</span>
+        </div>
+
+        <h3 class="sub-title">Un verbe pronominal : <em>s'appeler</em></h3>
+        <div class="see-lessons"><a href="03-pronoms.html">Leçon 3 · pronoms réfléchis</a></div>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>S'appeler <em>llamarse</em></th><th>Terminaison</th></tr></thead>
+            <tbody>
+              <tr><th>Je</th><td class="spk">je m'appe<u>ll</u>e</td><td class="term">-e</td></tr>
+              <tr><th>Tu</th><td class="spk">tu t'appe<u>ll</u>es</td><td class="term">-es</td></tr>
+              <tr><th>Il / Elle / On</th><td class="spk">il s'appe<u>ll</u>e</td><td class="term">-e</td></tr>
+              <tr><th>Nous</th><td class="spk">nous nous appe<u>l</u>ons</td><td class="term">-ons</td></tr>
+              <tr><th>Vous</th><td class="spk">vous vous appe<u>l</u>ez</td><td class="term">-ez</td></tr>
+              <tr><th>Ils / Elles</th><td class="spk">ils s'appe<u>ll</u>ent</td><td class="term">-ent</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="attn-box" data-es="Dos detalles. <b>1)</b> Cuando la terminación es muda (<em>-e, -es, -ent</em>), la palabra termina sonando en /l/ y se escribe con <b>doble l</b>: <em>je m'appelle</em>. Con <em>nous</em> y <em>vous</em> se oye la terminación y va una sola l: <em>nous nous appelons</em>. <b>2)</b> El pronombre (<em>me, te, se</em>) pierde la <em>e</em> delante de vocal y lleva apóstrofo: <em>m'appelle</em>, no <del>me appelle</del>.">
+          <span class="attn-label">Attention</span>
+          On entend <b>/l/</b> à la fin → on double le <em>l</em> : je m'appe<b>ll</b>e, ils s'appe<b>ll</b>ent. Mais : nous nous appe<b>l</b>ons.
+          <span class="rb-ex"><em>me</em>, <em>te</em>, <em>se</em> + voyelle → <b>m'</b>, <b>t'</b>, <b>s'</b> : <del>je me appelle</del> → je <em>m'</em>appelle.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pronoms ─────────────────────────────── -->
+    <section id="pronoms" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 2</div>
+        <h2 class="section-title">Les <em>pronoms</em></h2>
+        <p class="section-sub">Sujets et toniques, <em>tu</em> ou <em>vous</em>, <em>on</em> ou <em>nous</em>.</p>
+
+        <h3 class="sub-title">Pronoms sujets et toniques</h3>
+        <div class="see-lessons"><a href="03-pronoms.html">Leçon 3 · pronoms</a></div>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Sujet</th><th>Tonique</th><th>Exemple</th></tr></thead>
+            <tbody>
+              <tr><th>Je</th><td><b>moi</b></td><td class="spk wrap-cell">Qui a un café ? — Moi !</td></tr>
+              <tr><th>Tu</th><td><b>toi</b></td><td class="spk wrap-cell">Je vais au cinéma avec toi.</td></tr>
+              <tr><th>Il / Elle</th><td><b>lui</b> / <b>elle</b></td><td class="spk wrap-cell">C'est pour lui. C'est pour elle.</td></tr>
+              <tr><th>Nous</th><td><b>nous</b></td><td class="spk wrap-cell">Vous venez avec nous ?</td></tr>
+              <tr><th>Vous</th><td><b>vous</b></td><td class="spk wrap-cell">Vous, vous êtes grands.</td></tr>
+              <tr><th>Ils / Elles</th><td><b>eux</b> / <b>elles</b></td><td class="spk wrap-cell">Je pense à eux.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="El pronombre <b>tónico</b> es el que se usa <b>solo</b> (« ¿Quién quiere café? — ¡Yo! » = <em>Moi !</em>), <b>después de una preposición</b> (<em>avec toi</em> = contigo, <em>pour lui</em> = para él) o para <b>remarcar</b> el sujeto (<em>Vous, vous êtes grands</em> = ustedes sí que son grandes). Nunca se dice <del>avec tu</del> ni <del>pour il</del>.">
+          Le pronom <b>tonique</b> : seul, après une préposition (<em>avec</em>, <em>pour</em>, <em>à</em>, <em>chez</em>…) ou pour insister.
+          <span class="rb-ex"><del>avec tu</del> → avec <em>toi</em> · <del>chez il</del> → chez <em>lui</em></span>
+        </div>
+
+        <h3 class="sub-title"><em>Tu</em> ou <em>vous</em> ? <span class="tag-new">nouveau</span></h3>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Situation</th><th>Pronom</th><th>Relation</th></tr></thead>
+            <tbody>
+              <tr><td>Un ami</td><td><b>tu</b></td><td>amitié, proximité</td></tr>
+              <tr><td>Un frère ou une sœur</td><td><b>tu</b></td><td>famille</td></tr>
+              <tr><td>Un inconnu dans la rue</td><td><b>vous</b></td><td>distance</td></tr>
+              <tr><td>Un commerçant</td><td><b>vous</b></td><td>service, politesse</td></tr>
+              <tr><td>Un entretien d'embauche</td><td><b>vous</b></td><td>professionnel, formel</td></tr>
+              <tr><td>Un groupe d'amis</td><td><b>vous</b></td><td>pluriel</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="attn-box" data-es="<em>Tu</em> es como nuestro « vos »: con amigos y familia. <em>Vous</em> sirve para dos cosas: es el « usted » de respeto (desconocidos, comerciantes, una entrevista de trabajo) y también es el plural « ustedes », aunque sean amigos. <b>Ante la duda, usá <em>vous</em></b>: nunca ofende, mientras que un <em>tu</em> fuera de lugar puede sonar maleducado o demasiado confianzudo.">
+          <span class="attn-label">En cas de doute</span>
+          Utilisez toujours <b>vous</b> : c'est une marque de respect qui n'offense jamais. Un <em>tu</em> mal placé peut paraître impoli ou trop familier.
+        </div>
+
+        <h3 class="sub-title"><em>On</em> ou <em>nous</em> ? <span class="tag-new">nouveau</span></h3>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th></th><th>On</th><th>Nous</th></tr></thead>
+            <tbody>
+              <tr><th>Registre</th><td>familier, courant (oral)</td><td>soutenu, formel (écrit)</td></tr>
+              <tr><th>Conjugaison</th><td>3<sup>e</sup> personne du singulier (comme <em>il</em>)</td><td>1<sup>re</sup> personne du pluriel</td></tr>
+              <tr><th>Exemple</th><td class="spk">On va au cinéma.</td><td class="spk">Nous allons au cinéma.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="En el francés hablado, <em>on</em> reemplaza casi siempre a <em>nous</em>: <em>on va au cinéma</em> = « vamos al cine ». Ojo con la conjugación: <em>on</em> va con el verbo en 3.ª del singular, como <em>il</em> (<em>on <b>va</b></em>, no <del>on allons</del>). <em>On</em> también sirve para hablar en general, como « la gente » o « se » en español: <em>en France, on mange du pain</em>.">
+          <em>On</em> = <em>nous</em> à l'oral, mais le verbe est conjugué comme <em>il</em> : on <b>va</b>, on <b>est</b>, on <b>a</b>.
+          <span class="rb-ex"><em>On</em> exprime aussi une généralité : « les gens », « tout le monde ». En France, on mange du pain.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Apostrophe ──────────────────────────── -->
+    <section id="apostrophe" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 3</div>
+        <h2 class="section-title">L'<em>apostrophe</em> <span class="tag-new">nouveau</span></h2>
+        <p class="section-sub">« L'apostrophe est une guerre de voyelles : la première voyelle perd toujours et se transforme en poussière. »</p>
+
+        <div class="rule-box" data-es="El apóstrofo aparece cuando se encuentran dos vocales: la primera « pierde » y se convierte en <b>'</b>. Pasa cuando <b>(1)</b> la primera palabra es corta (<em>le, la, je, de, que, ne, me, te, se</em>) y <b>(2)</b> la segunda empieza con vocal o con <em>h</em> muda. Así se evita juntar dos vocales.">
+          On met une apostrophe quand :
+          <span class="rb-ex">1. le premier mot est <b>court</b> : <em>le, la, je, de, que, ne, me, te, se</em> ;</span>
+          <span class="rb-ex">2. le deuxième mot commence par <b>a, e, i, o, u</b> (parfois <b>y</b>) ou un <b>h muet</b>.</span>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <div class="col-head"><b>Oui</b> · apostrophe</div>
+            <p class="elide spk-line" data-say="j'ai"><del>je ai</del> → <b>j'</b>ai</p>
+            <p class="elide spk-line" data-say="l'école"><del>le école</del> → <b>l'</b>école</p>
+            <p class="elide spk-line" data-say="l'amie"><del>la amie</del> → <b>l'</b>amie</p>
+            <p class="elide spk-line" data-say="l'homme"><del>le homme</del> → <b>l'</b>homme</p>
+            <p class="elide spk-line" data-say="d'Italie"><del>de Italie</del> → <b>d'</b>Italie</p>
+            <p class="elide spk-line" data-say="je n'aime pas"><del>je ne aime pas</del> → je <b>n'</b>aime pas</p>
+            <p class="elide spk-line" data-say="qu'il"><del>que il</del> → <b>qu'</b>il</p>
+          </div>
+          <div>
+            <div class="col-head"><b>Non</b> · jamais d'apostrophe</div>
+            <p class="elide spk-line" data-say="tu es">avec <b>tu</b> : tu es, tu as</p>
+            <p class="elide spk-line" data-say="qui est là ?">avec <b>qui</b> : qui est là ?</p>
+            <p class="elide spk-line" data-say="le un, le huit, le onze">devant <b>un</b>, <b>huit</b>, <b>onze</b> (les nombres) : le un, le huit, le onze</p>
+          </div>
+        </div>
+        <p class="ex-tip" style="margin-top:.8rem;">Touchez une ligne pour l'écouter.</p>
+        <div class="see-lessons"><a href="05-le-la-les.html">Leçon 5 · l'</a><a href="06-la-negation.html">Leçon 6 · n' et d'</a></div>
+      </div>
+    </section>
+
+    <!-- ── Articles ────────────────────────────── -->
+    <section id="articles" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 4</div>
+        <h2 class="section-title">Les <em>articles</em> et la négation</h2>
+        <div class="see-lessons"><a href="04-un-une-des.html">Leçon 4 · un, une, des</a><a href="05-le-la-les.html">Leçon 5 · le, la, les</a><a href="06-la-negation.html">Leçon 6 · la négation</a></div>
+
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Genre et nombre</th><th>Articles définis</th><th>Articles indéfinis</th></tr></thead>
+            <tbody>
+              <tr><th>Masculin singulier</th><td><b>le</b> (<b>l'</b> + voyelle / h)</td><td><b>un</b></td></tr>
+              <tr><th>Féminin singulier</th><td><b>la</b> (<b>l'</b> + voyelle / h)</td><td><b>une</b></td></tr>
+              <tr><th>Pluriel (m. et f.)</th><td><b>les</b></td><td><b>des</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="En español muchas veces no ponemos artículo: « como bananas ». En francés <b>siempre</b> hay un artículo delante del sustantivo: <em>je mange <b>des</b> bananes</em>.">
+          En espagnol on dit « como bananas », sans article. En français, il faut un article :
+          <span class="rb-ex spk-line" data-say="Je mange des bananes.">Je mange <em>des</em> bananes.</span>
+        </div>
+
+        <h3 class="sub-title">Un, une, des + négation → <em>de</em> / <em>d'</em></h3>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Sujet</th><th>Négation 1</th><th>Verbe</th><th>Négation 2</th><th>Complément</th></tr></thead>
+            <tbody>
+              <tr><td>Je</td><td>ne</td><td>mange</td><td>pas</td><td class="spk" data-say="Je ne mange pas de banane."><b>de</b> banane</td></tr>
+              <tr><td>Je</td><td>ne</td><td>mange</td><td>pas</td><td class="spk" data-say="Je ne mange pas d'ananas."><b>d'</b>ananas</td></tr>
+              <tr><td>Je</td><td>n'</td><td>aime</td><td>pas</td><td class="spk" data-say="Je n'aime pas la banane."><b>la</b> banane</td></tr>
+              <tr><td>Je</td><td>n'</td><td>aime</td><td>pas</td><td class="spk" data-say="Je n'aime pas l'ananas."><b>l'</b>ananas</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="attn-box" data-es="Después de una negación, <em>un</em>, <em>une</em> y <em>des</em> se convierten en <b>de</b> (o <b>d'</b> delante de vocal): <em>je ne mange pas <b>de</b> banane</em>. Pero <em>le, la, l', les</em> <b>no cambian</b>. Y los gustos (<em>aimer, adorer, détester</em>) van siempre con <em>le, la, les</em>: <em>je n'aime pas <b>les</b> olives</em>.">
+          <span class="attn-label">À retenir</span>
+          <em>un</em>, <em>une</em>, <em>des</em> → <b>de</b> / <b>d'</b> après la négation. <em>le</em>, <em>la</em>, <em>l'</em>, <em>les</em> ne changent pas.
+          <span class="rb-ex">Les goûts vont toujours avec <em>le</em>, <em>la</em>, <em>les</em> : j'adore <em>le</em> chocolat, je déteste <em>les</em> pommes, je n'aime pas <em>les</em> olives.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Féminin & pays ──────────────────────── -->
+    <section id="genre" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 5</div>
+        <h2 class="section-title">Le féminin, les <em>nationalités</em> et les pays</h2>
+        <div class="see-lessons"><a href="01-etre.html">Leçon 1 · nationalités</a><a href="07-au-aux-en-chez.html">Leçon 7 · pays</a></div>
+
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Règle</th><th>Masculin</th><th>Féminin</th></tr></thead>
+            <tbody>
+              <tr><th>En général : + <b>e</b></th><td class="spk">français, allemand</td><td class="spk">française, allemande</td></tr>
+              <tr><th>Finit par <b>-e</b> : pas de changement</th><td class="spk">belge, suisse</td><td class="spk">belge, suisse</td></tr>
+              <tr><th>Finit par <b>-en</b> : on double le <b>n</b></th><td class="spk">italien, canadien</td><td class="spk">italienne, canadienne</td></tr>
+              <tr><th>Attention !</th><td class="spk">grec</td><td class="spk">grecque</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rule-box" data-es="Para el femenino, en general se agrega una <b>-e</b>. Fijate que al agregarla <b>se empieza a pronunciar la consonante final</b>: <em>françai<u>s</u></em> no suena la s, <em>françai<b>se</b></em> sí. Si ya termina en <em>-e</em>, no cambia. Si termina en <em>-en</em>, se duplica la n: <em>italien<b>ne</b></em>. Y hay irregulares, como <em>grec → grecque</em>.">
+          Avec le <b>-e</b> du féminin, on entend la consonne finale : françai<em>s</em> [frɑ̃sɛ] → françai<em>se</em> [frɑ̃sɛz].
+        </div>
+
+        <h3 class="sub-title">Le genre des pays</h3>
+        <div class="rule-box" data-es="Los países que terminan en <b>-e</b> son <b>femeninos</b> (<em>la France, la Grèce, l'Italie</em>), con seis excepciones que son masculinas: <em>le Mexique, le Cambodge, le Mozambique, le Belize, le Zimbabwe, le Suriname</em>. Los demás son masculinos (<em>le Japon, le Canada, l'Uruguay</em>).">
+          Les pays qui finissent par <b>-e</b> sont <b>féminins</b> : la France, la Grèce, l'Italie…
+          <span class="rb-ex">Sauf : le Mexique, le Cambodge, le Mozambique, le Belize, le Zimbabwe, le Suriname.</span>
+        </div>
+        <div class="table-scroll">
+          <table class="art-table">
+            <thead><tr><th>Préposition</th><th>Pays</th><th>Exemple</th></tr></thead>
+            <tbody>
+              <tr><th>au</th><td>masculin</td><td class="spk">Je vais au Japon.</td></tr>
+              <tr><th>en</th><td>féminin</td><td class="spk">Je vais en France.</td></tr>
+              <tr><th>en</th><td>masculin qui commence par une voyelle</td><td class="spk">Je vais en Uruguay.</td></tr>
+              <tr><th>aux</th><td>pluriel</td><td class="spk">Je vais aux États-Unis.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Prépositions ────────────────────────── -->
+    <section id="prepositions" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 6</div>
+        <h2 class="section-title"><em>Aller à</em>, <em>venir de</em></h2>
+        <p class="section-sub">La direction (où ?) et la provenance (d'où ?). Touchez un exemple pour l'écouter.</p>
+        <div class="see-lessons"><a href="07-au-aux-en-chez.html">Leçon 7 · à, au, aux, chez</a><a href="08-venir-de.html">Leçon 8 · venir de</a></div>
+
+        <div class="two-col">
+          <div>
+            <div class="col-head"><b>Aller</b> · direction : où ?</div>
+            <div class="table-scroll">
+              <table class="art-table">
+                <thead><tr><th>Cas</th><th>Exemple</th></tr></thead>
+                <tbody>
+                  <tr><th>personne</th><td class="spk">Je vais <b>chez</b> le boulanger.</td></tr>
+                  <tr><th>masc. sing.</th><td class="spk">Je vais <b>au</b> stade.</td></tr>
+                  <tr><th>fém. sing.</th><td class="spk">Je vais <b>à la</b> piscine.</td></tr>
+                  <tr><th>voyelle / h</th><td class="spk">Je vais <b>à l'</b>hôpital.</td></tr>
+                  <tr><th>pluriel</th><td class="spk">Je vais <b>aux</b> toilettes.</td></tr>
+                  <tr><th>ville</th><td class="spk">Je vais <b>à</b> Montevideo.</td></tr>
+                  <tr><th>pays</th><td class="spk">Je vais <b>en</b> Uruguay.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="col-head"><b>Venir</b> · provenance : d'où ?</div>
+            <div class="table-scroll">
+              <table class="art-table">
+                <thead><tr><th>Cas</th><th>Exemple</th></tr></thead>
+                <tbody>
+                  <tr><th>personne</th><td class="spk">Je viens <b>de chez</b> le coiffeur.</td></tr>
+                  <tr><th>masc. sing.</th><td class="spk">Je viens <b>du</b> marché.</td></tr>
+                  <tr><th>fém. sing.</th><td class="spk">Je viens <b>de la</b> plage.</td></tr>
+                  <tr><th>voyelle / h</th><td class="spk">Je viens <b>de l'</b>hôtel.</td></tr>
+                  <tr><th>pluriel</th><td class="spk">Je viens <b>des</b> Pays-Bas.</td></tr>
+                  <tr><th>ville</th><td class="spk">Je viens <b>de</b> Montevideo.</td></tr>
+                  <tr><th>pays</th><td class="spk">Je viens <b>d'</b>Uruguay.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="rule-box" data-es="Las dos tablas son espejo una de la otra: donde <em>aller</em> lleva <b>à</b>, <em>venir</em> lleva <b>de</b>. Y las contracciones también: <em>à + le = <b>au</b></em> ↔ <em>de + le = <b>du</b></em>; <em>à + les = <b>aux</b></em> ↔ <em>de + les = <b>des</b></em>. Con una persona: <em>chez</em> ↔ <em>de chez</em>.">
+          Les deux tableaux sont des miroirs : <em>à</em> ↔ <em>de</em>, <em>au</em> ↔ <em>du</em>, <em>aux</em> ↔ <em>des</em>, <em>chez</em> ↔ <em>de chez</em>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Vocabulaire ─────────────────────────── -->
+    <section id="vocabulaire" class="lesson-section">
+      <div class="wrap">
+        <div class="section-kicker">Fiche 7</div>
+        <h2 class="section-title">Le <em>vocabulaire</em> du chapitre</h2>
+        <p class="section-sub">Touchez ▶ pour écouter. Cachez l'espagnol pour vous tester, puis touchez « ? » pour vérifier.</p>
+
+        <div class="voc-tools" data-es="Las palabras que la profesora marcó como vocabulario del capítulo, por temas. Con <em>Cacher l'espagnol</em> se tapan las traducciones: leé la palabra en francés, decí qué significa y tocá el « ? » para ver si acertaste. Agregué el artículo (<em>le, la, l'</em>) y el femenino, que también hay que saber.">
+          <button class="btn-check" id="vocToggle" type="button">Cacher l'espagnol</button>
+          <span class="voc-count" id="vocCount"></span>
+        </div>
+        <div class="voc-grid" id="vocGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════ FOOTER ═══════════════════════════════════════ -->
+  <footer>
+    <p class="colophon">Grammaire A1–A2 · Révisions du chapitre 1 — la synthèse de la professeure. Audio via Web Speech API / Google TTS. Fuente : 9. Révisions chapitre 1.pptx.</p>
+    <a href="../index.html" class="back-link">Portada del curso</a>
+  </footer>
+
+  <div class="audio-status" id="audioStatus"></div>
+
+  <script src="../shared.js"></script>
+  <script>
+  /* ══════════════════════════════════════════════════════
+     DATOS — inline (sin fetch, funciona con file://)
+     Fuente: 9. Révisions chapitre 1.pptx (diapositivas 12-13).
+     Traducciones en español rioplatense. Se agregó el
+     artículo y el femenino a las palabras de la profesora.
+  ══════════════════════════════════════════════════════ */
+  const VOCAB = [
+    { t:'Nationalités', e:'🌍', w:[
+      ['allemand, allemande','alemán, alemana'], ['marocain, marocaine','marroquí'],
+      ['anglais, anglaise','inglés, inglesa'], ['chinois, chinoise','chino, china'],
+      ['français, française','francés, francesa'], ['canadien, canadienne','canadiense'],
+      ['colombien, colombienne','colombiano, colombiana'], ['italien, italienne','italiano, italiana'],
+      ['grec, grecque','griego, griega'], ['belge','belga'], ['suisse','suizo, suiza'] ]},
+    { t:'Professions', e:'👩‍🍳', w:[
+      ['le chanteur, la chanteuse','cantante'], ['le danseur, la danseuse','bailarín, bailarina'],
+      ['le docteur','médico, médica'], ['le professeur, la professeure','profesor, profesora'],
+      ['le jardinier, la jardinière','jardinero, jardinera'], ['le, la pilote','piloto'],
+      ['le footballeur, la footballeuse','futbolista'], ['le boulanger, la boulangère','panadero, panadera'],
+      ['le, la dentiste','dentista'] ]},
+    { t:'Animaux', e:'🐾', w:[
+      ['le chien','perro'], ['le chat','gato'], ['la souris','ratón'], ['le poisson','pez'],
+      ['la poule','gallina'], ['le hamster','hámster'], ['la tortue','tortuga'], ['le cheval','caballo'] ]},
+    { t:'Sensations', e:'🥶', w:[
+      ['avoir faim','tener hambre'], ['avoir soif','tener sed'], ['avoir peur','tener miedo'],
+      ['avoir froid','tener frío'], ['avoir chaud','tener calor'] ]},
+    { t:'Identité', e:'🪪', w:[
+      ['le nom','apellido'], ['le prénom','nombre'], ["l'âge (m)",'edad'],
+      ['le collégien, la collégienne','estudiante de liceo'], ['le garçon','chico, varón'],
+      ["l'homme (m)",'hombre'], ['la fille','chica'], ['la femme','mujer'] ]},
+    { t:'Famille', e:'👨‍👩‍👧', w:[
+      ['le frère','hermano'], ['la sœur','hermana'], ['le parent','padre, madre'],
+      ["l'enfant (m/f)",'niño, niña'], ['la grand-mère (mamie)','abuela'], ['le grand-père (papy)','abuelo'] ]},
+    { t:'Adjectifs', e:'✨', w:[
+      ['petit, petite','chico, pequeño'], ['grand, grande','grande'], ['malade','enfermo, enferma'],
+      ['intelligent, intelligente','inteligente'], ['fatigué, fatiguée','cansado, cansada'] ]},
+    { t:'Matériel scolaire', e:'🎒', w:[
+      ['le livre','libro'], ["l'ordinateur (m)",'computadora'], ['le stylo','birome'],
+      ['le classeur','carpeta'], ['la gomme','goma'], ['la trousse','cartuchera'], ['la règle','regla'],
+      ['le cartable, le sac à dos','mochila'], ['le crayon à papier','lápiz'], ['la carte du monde','mapamundi'] ]},
+    { t:'Nature', e:'🌷', w:[ ['la plante','planta'], ['la fleur','flor'] ]},
+    { t:'Transports', e:'🚲', w:[ ['la voiture','auto'], ['le vélo','bicicleta, bici'], ['le bus','ómnibus'] ]},
+    { t:'Meubles', e:'🪑', w:[ ['la table','mesa'], ['la chaise','silla'], ['le bureau','escritorio'] ]},
+    { t:'Vêtements', e:'👕', w:[
+      ['le manteau','abrigo, tapado'], ["l'écharpe (f)",'bufanda'], ['le jogging','jogging, deportivo'],
+      ['la robe','vestido'], ['la jupe','pollera'], ['le t-shirt','remera'], ['la casquette','gorra'],
+      ['le pantalon','pantalón'], ['le pull','buzo'], ['les chaussures (f)','zapatos'],
+      ['les chaussettes (f)','medias'], ['le short','short'] ]},
+    { t:'Couleurs', e:'🎨', w:[
+      ['rouge','rojo'], ['jaune','amarillo'], ['bleu, bleue','azul'], ['vert, verte','verde'],
+      ['orange','naranja'], ['noir, noire','negro'], ['blanc, blanche','blanco'] ]},
+    { t:'Nourriture', e:'🍎', w:[
+      ['le riz','arroz'], ["l'orange (f)",'naranja'], ['la pomme','manzana'], ['le chocolat','chocolate'],
+      ['la glace','helado'], ['les frites (f)','papas fritas'], ['le thé','té'], ["l'eau (f)",'agua'],
+      ['la poire','pera'], ['les pâtes (f)','fideos, pasta'], ['la confiture','mermelada'],
+      ['le fruit','fruta'], ['la viande','carne'], ['le poisson','pescado'], ["l'abricot (m)",'damasco'],
+      ['le kiwi','kiwi'], ["l'ananas (m)",'ananá'], ['la pizza','pizza'], ['le sandwich','sándwich'],
+      ['le camembert, le gouda, le cheddar, la feta','quesos'], ['le gâteau','torta'] ]},
+    { t:'Matières scolaires', e:'📐', w:[
+      ['les mathématiques (f)','matemática'], ["l'histoire (f)",'historia'], ['la géographie','geografía'],
+      ["l'EPS (f)",'educación física'], ['la musique','música'], ['les arts plastiques (m)','dibujo, artes plásticas'],
+      ['les SVT (f)','biología, ciencias naturales'], ['la technologie','tecnología'],
+      ['la littérature','literatura'], ['la physique-chimie','física y química'] ]},
+    { t:'Lieux', e:'🏛️', w:[
+      ["l'école (f)",'escuela'], ['le parc','parque'], ['le supermarché','supermercado'],
+      ['le dentiste','dentista'], ['le cinéma','cine'], ['les toilettes (f)','baño'], ['la piscine','piscina'],
+      ['la plage','playa'], ['le musée','museo'], ['la boulangerie','panadería'], ['la maison','casa'],
+      ['le café','café, bar'], ['le théâtre','teatro'], ['la poste','correo'], ['la pharmacie','farmacia'],
+      ['la banque','banco'], ['le marché','mercado, feria'], ["l'opéra (m)",'ópera'], ['le stade','estadio'],
+      ['la chambre','cuarto, dormitorio'], ['la ville','ciudad'], ['le pays','país'] ]},
+    { t:'Nombres de 0 à 20', e:'🔢', w:[
+      ['0 · zéro','cero'], ['1 · un','uno'], ['2 · deux','dos'], ['3 · trois','tres'], ['4 · quatre','cuatro'],
+      ['5 · cinq','cinco'], ['6 · six','seis'], ['7 · sept','siete'], ['8 · huit','ocho'], ['9 · neuf','nueve'],
+      ['10 · dix','diez'], ['11 · onze','once'], ['12 · douze','doce'], ['13 · treize','trece'],
+      ['14 · quatorze','catorce'], ['15 · quinze','quince'], ['16 · seize','dieciséis'],
+      ['17 · dix-sept','diecisiete'], ['18 · dix-huit','dieciocho'], ['19 · dix-neuf','diecinueve'], ['20 · vingt','veinte'] ]}
+  ];
+
+  /* ══════════════════════════════════════════════════════
+     RENDER
+  ══════════════════════════════════════════════════════ */
+  function audioBtn(text) {
+    const btn = document.createElement('button');
+    btn.className = 'mini-audio';
+    btn.textContent = '▶';
+    btn.title = 'Écouter';
+    btn.addEventListener('click', () => speak(typeof text === 'function' ? text() : text, btn));
+    return btn;
+  }
+
+  // Lo que se lee en voz alta: sin "(m)", "(f)", "(m/f)" ni el número
+  function sayable(fr) {
+    return fr.replace(/\s*\((m|f|m\/f)\)/g, '').replace(/^\d+ · /, '');
+  }
+
+  function renderVocab() {
+    const grid = document.getElementById('vocGrid');
+    let n = 0;
+    VOCAB.forEach(theme => {
+      const card = document.createElement('div');
+      card.className = 'voc-card';
+      const head = document.createElement('div');
+      head.className = 'voc-head';
+      head.innerHTML = '<span class="emo">' + theme.e + '</span>' + escapeHtml(theme.t);
+      card.appendChild(head);
+      theme.w.forEach(([fr, es]) => {
+        n++;
+        const row = document.createElement('div');
+        row.className = 'voc-row';
+        row.appendChild(audioBtn(sayable(fr)));
+        const f = document.createElement('span');
+        f.className = 'voc-fr';
+        f.textContent = fr;
+        const s = document.createElement('span');
+        s.className = 'voc-es';
+        s.textContent = es;
+        s.addEventListener('click', () => s.classList.toggle('peek'));
+        row.appendChild(f);
+        row.appendChild(s);
+        card.appendChild(row);
+      });
+      grid.appendChild(card);
+    });
+    document.getElementById('vocCount').textContent = n + ' mots · ' + VOCAB.length + ' thèmes';
+
+    const toggle = document.getElementById('vocToggle');
+    toggle.addEventListener('click', () => {
+      const quiz = grid.classList.toggle('quiz');
+      grid.querySelectorAll('.voc-es.peek').forEach(s => s.classList.remove('peek'));
+      toggle.textContent = quiz ? "Montrer l'espagnol" : "Cacher l'espagnol";
+    });
+  }
+
+  // Celdas y líneas con audio: data-say o, si no hay, el texto visible
+  function setupSpeakCells() {
+    document.querySelectorAll('td.spk, .spk-line').forEach(el => {
+      el.title = 'Écouter';
+      el.style.cursor = 'pointer';
+      el.addEventListener('click', () => speak(el.dataset.say || el.textContent.trim(), el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════
+     AYUDA EN ESPAÑOL — glosas a demanda
+     Cada elemento con data-es recibe un botón "ES" que
+     despliega la explicación en español DEBAJO del texto
+     francés (nunca encima: primero se intenta en francés).
+     Se usa clic, no hover, para que funcione en celular.
+  ══════════════════════════════════════════════════════ */
+  const GLOSSES = [];
+
+  function setupGlosses() {
+    document.querySelectorAll('[data-es]').forEach(el => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'es-btn';
+      btn.textContent = 'ES';
+      btn.title = 'Ver la explicación en español';
+      btn.setAttribute('aria-expanded', 'false');
+
+      const gloss = document.createElement('div');
+      gloss.className = 'es-gloss';
+      gloss.innerHTML = '<span class="es-tag">🇪🇸 En español</span>' + el.getAttribute('data-es');
+
+      const row = document.createElement('div');
+      row.className = 'es-row';
+      row.appendChild(btn);
+      el.insertAdjacentElement('afterend', row);
+      row.insertAdjacentElement('afterend', gloss);
+
+      btn.addEventListener('click', () => toggleGloss(btn, gloss));
+      GLOSSES.push({ btn, gloss });
+    });
+
+    const master = document.getElementById('esToggle');
+    master.addEventListener('click', () => {
+      const turnOn = GLOSSES.some(g => !g.gloss.classList.contains('show'));
+      GLOSSES.forEach(g => setGloss(g.btn, g.gloss, turnOn));
+      syncMaster();
+    });
+  }
+
+  function setGloss(btn, gloss, show) {
+    gloss.classList.toggle('show', show);
+    btn.classList.toggle('on', show);
+    btn.setAttribute('aria-expanded', String(show));
+  }
+
+  function toggleGloss(btn, gloss) {
+    setGloss(btn, gloss, !gloss.classList.contains('show'));
+    syncMaster();
+  }
+
+  function syncMaster() {
+    const shown = GLOSSES.filter(g => g.gloss.classList.contains('show')).length;
+    document.getElementById('esToggle').classList.toggle('on', shown === GLOSSES.length && shown > 0);
+  }
+
+  /* ══════════════════════════════════════════════════════
+     SCROLL SPY
+  ══════════════════════════════════════════════════════ */
+  function setupScrollSpy() {
+    const links = document.querySelectorAll('.nav-links a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    sections.forEach(s => obs.observe(s));
+  }
+
+  /* ══════════════════════════════════════════════════════
+     INIT
+  ══════════════════════════════════════════════════════ */
+  renderVocab();
+  setupSpeakCells();
+  setupGlosses();
+  setupScrollSpy();
+  </script>
+  <!-- Analytics: reemplazá gustavomoreirauy con el código de tu cuenta en goatcounter.com -->
+  <script data-goatcounter="https://gustavomoreirauy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
+</body>
+</html>
